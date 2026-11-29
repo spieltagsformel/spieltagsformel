@@ -1,0 +1,492 @@
+{
+ "saison": "2026-27",
+ "spieltag": 11,
+ "spiele": [
+  {
+   "id": 83253,
+   "heim": "SV Werder Bremen",
+   "gast": "Borussia Mönchengladbach",
+   "tore": "3:3",
+   "ergebnis": "remis",
+   "regel": "heim",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.495,
+     0.2718,
+     0.2332
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.2718,
+    "rps": 0.14970362,
+    "brier": 0.8296824799999999
+   },
+   "markt": {
+    "p": [
+     0.5685,
+     0.2239,
+     0.2076
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.2239,
+    "rps": 0.183145005,
+    "brier": 0.9686212200000001
+   }
+  },
+  {
+   "id": 83250,
+   "heim": "1. FSV Mainz 05",
+   "gast": "1. FC Union Berlin",
+   "tore": "2:1",
+   "ergebnis": "heim",
+   "regel": "heim",
+   "regel_treffer": true,
+   "formel": {
+    "p": [
+     0.4987,
+     0.2711,
+     0.2302
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.4987,
+    "rps": 0.15214686500000002,
+    "brier": 0.3777889400000001
+   },
+   "markt": {
+    "p": [
+     0.6578,
+     0.1966,
+     0.1456
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.6578,
+    "rps": 0.06915009999999998,
+    "brier": 0.17695175999999996
+   }
+  },
+  {
+   "id": 83251,
+   "heim": "Hamburger SV",
+   "gast": "FC Bayern München",
+   "tore": "0:0",
+   "ergebnis": "remis",
+   "regel": "gast",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.0703,
+     0.1832,
+     0.7465
+    ],
+    "tipp": "gast",
+    "treffer": false,
+    "p_ergebnis": 0.1832,
+    "rps": 0.28110217,
+    "brier": 1.22936658
+   },
+   "markt": {
+    "p": [
+     0.134,
+     0.1766,
+     0.6894
+    ],
+    "tipp": "gast",
+    "treffer": false,
+    "p_ergebnis": 0.1766,
+    "rps": 0.24661418000000002,
+    "brier": 1.17121592
+   }
+  },
+  {
+   "id": 83252,
+   "heim": "1. FC Köln",
+   "gast": "SV 07 Elversberg",
+   "tore": "5:0",
+   "ergebnis": "heim",
+   "regel": "gast",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.4464,
+     0.2797,
+     0.2739
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.4464,
+    "rps": 0.19074708499999998,
+    "brier": 0.45972625999999994
+   },
+   "markt": {
+    "p": [
+     0.4764,
+     0.2544,
+     0.2692
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.4764,
+    "rps": 0.17331280000000004,
+    "brier": 0.4113449600000001
+   }
+  },
+  {
+   "id": 83254,
+   "heim": "SC Paderborn 07",
+   "gast": "FC Schalke 04",
+   "tore": "8:1",
+   "ergebnis": "heim",
+   "regel": "remis",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.4804,
+     0.2745,
+     0.2451
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.4804,
+    "rps": 0.16502908500000005,
+    "brier": 0.4054084200000001
+   },
+   "markt": {
+    "p": [
+     0.3532,
+     0.2693,
+     0.3775
+    ],
+    "tipp": "gast",
+    "treffer": false,
+    "p_ergebnis": 0.3532,
+    "rps": 0.280428245,
+    "brier": 0.63337898
+   }
+  },
+  {
+   "id": 83247,
+   "heim": "VfB Stuttgart",
+   "gast": "Eintracht Frankfurt",
+   "tore": "2:2",
+   "ergebnis": "remis",
+   "regel": "remis",
+   "regel_treffer": true,
+   "formel": {
+    "p": [
+     0.5058,
+     0.2696,
+     0.2246
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.2696,
+    "rps": 0.15313939999999998,
+    "brier": 0.83976296
+   },
+   "markt": {
+    "p": [
+     0.5299,
+     0.2161,
+     0.254
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.2161,
+    "rps": 0.17265500500000003,
+    "brier": 0.9598092200000001
+   }
+  },
+  {
+   "id": 83249,
+   "heim": "SC Freiburg",
+   "gast": "RB Leipzig",
+   "tore": "2:2",
+   "ergebnis": "remis",
+   "regel": "remis",
+   "regel_treffer": true,
+   "formel": {
+    "p": [
+     0.3247,
+     0.2848,
+     0.3905
+    ],
+    "tipp": "gast",
+    "treffer": false,
+    "p_ergebnis": 0.2848,
+    "rps": 0.12896017,
+    "brier": 0.76943138
+   },
+   "markt": {
+    "p": [
+     0.3674,
+     0.257,
+     0.3756
+    ],
+    "tipp": "gast",
+    "treffer": false,
+    "p_ergebnis": 0.257,
+    "rps": 0.13802905999999998,
+    "brier": 0.82810712
+   }
+  },
+  {
+   "id": 83248,
+   "heim": "TSG Hoffenheim",
+   "gast": "FC Augsburg",
+   "tore": "0:4",
+   "ergebnis": "gast",
+   "regel": "remis",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.4782,
+     0.2749,
+     0.2469
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.2469,
+    "rps": 0.39791742500000005,
+    "brier": 0.8714048600000001
+   },
+   "markt": {
+    "p": [
+     0.5236,
+     0.215,
+     0.2613
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.2613,
+    "rps": 0.40984345999999994,
+    "brier": 0.86605965
+   }
+  },
+  {
+   "id": 83246,
+   "heim": "Borussia Dortmund",
+   "gast": "Bayer 04 Leverkusen",
+   "tore": "1:2",
+   "ergebnis": "gast",
+   "regel": "heim",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.4852,
+     0.2737,
+     0.2412
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.2412,
+    "rps": 0.40567412500000005,
+    "brier": 0.8861081700000001
+   },
+   "markt": {
+    "p": [
+     0.4513,
+     0.2441,
+     0.3046
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.3046,
+    "rps": 0.343626425,
+    "brier": 0.74683766
+   }
+  }
+ ],
+ "zusammenfassung": {
+  "spiele": 9,
+  "formel": {
+   "n": 9,
+   "treffer": 3,
+   "rps": 0.22493554944444444,
+   "brier": 0.74096445,
+   "remis_getippt": 0
+  },
+  "markt": {
+   "n": 9,
+   "treffer": 2,
+   "rps": 0.22408936444444447,
+   "brier": 0.75136961,
+   "remis_getippt": 0
+  },
+  "regel": {
+   "n": 9,
+   "treffer": 3,
+   "remis_getippt": 4
+  },
+  "community": null,
+  "daneben": {
+   "id": 83251,
+   "heim": "Hamburger SV",
+   "gast": "FC Bayern München",
+   "tore": "0:0",
+   "ergebnis": "remis",
+   "regel": "gast",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.0703,
+     0.1832,
+     0.7465
+    ],
+    "tipp": "gast",
+    "treffer": false,
+    "p_ergebnis": 0.1832,
+    "rps": 0.28110217,
+    "brier": 1.22936658
+   },
+   "markt": {
+    "p": [
+     0.134,
+     0.1766,
+     0.6894
+    ],
+    "tipp": "gast",
+    "treffer": false,
+    "p_ergebnis": 0.1766,
+    "rps": 0.24661418000000002,
+    "brier": 1.17121592
+   }
+  },
+  "volltreffer": {
+   "id": 83250,
+   "heim": "1. FSV Mainz 05",
+   "gast": "1. FC Union Berlin",
+   "tore": "2:1",
+   "ergebnis": "heim",
+   "regel": "heim",
+   "regel_treffer": true,
+   "formel": {
+    "p": [
+     0.4987,
+     0.2711,
+     0.2302
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.4987,
+    "rps": 0.15214686500000002,
+    "brier": 0.3777889400000001
+   },
+   "markt": {
+    "p": [
+     0.6578,
+     0.1966,
+     0.1456
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.6578,
+    "rps": 0.06915009999999998,
+    "brier": 0.17695175999999996
+   }
+  },
+  "ergebnisse": {
+   "heim": 3,
+   "remis": 4,
+   "gast": 2
+  }
+ },
+ "bilanz_seit_start": {
+  "spiele": 36,
+  "formel": {
+   "n": 36,
+   "treffer": 21,
+   "rps": 0.18358672777777776,
+   "brier": 0.5736567119444445,
+   "remis_getippt": 0
+  },
+  "markt": {
+   "n": 36,
+   "treffer": 20,
+   "rps": 0.18648019652777778,
+   "brier": 0.5828039133333334,
+   "remis_getippt": 0
+  },
+  "regel": {
+   "n": 36,
+   "treffer": 19,
+   "remis_getippt": 7
+  },
+  "community": null,
+  "daneben": {
+   "id": 83237,
+   "heim": "FC Bayern München",
+   "gast": "1. FC Köln",
+   "tore": "1:1",
+   "ergebnis": "remis",
+   "regel": "heim",
+   "regel_treffer": false,
+   "formel": {
+    "p": [
+     0.8239,
+     0.1393,
+     0.0368
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.1393,
+    "rps": 0.340082725,
+    "brier": 1.42096994
+   },
+   "markt": {
+    "p": [
+     0.8876,
+     0.0713,
+     0.0412
+    ],
+    "tipp": "heim",
+    "treffer": false,
+    "p_ergebnis": 0.0713,
+    "rps": 0.39476148499999997,
+    "brier": 1.6520148899999998
+   }
+  },
+  "volltreffer": {
+   "id": 83228,
+   "heim": "Borussia Dortmund",
+   "gast": "SV 07 Elversberg",
+   "tore": "2:1",
+   "ergebnis": "heim",
+   "regel": "heim",
+   "regel_treffer": true,
+   "formel": {
+    "p": [
+     0.7378,
+     0.1876,
+     0.0745
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.7378,
+    "rps": 0.037156999999999996,
+    "brier": 0.10949284999999999
+   },
+   "markt": {
+    "p": [
+     0.7332,
+     0.1559,
+     0.1108
+    ],
+    "tipp": "heim",
+    "treffer": true,
+    "p_ergebnis": 0.7332,
+    "rps": 0.041740525000000014,
+    "brier": 0.10776369000000002
+   }
+  },
+  "ergebnisse": {
+   "heim": 16,
+   "remis": 10,
+   "gast": 10
+  },
+  "spieltage": 4
+ }
+}
