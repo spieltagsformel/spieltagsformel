@@ -1,0 +1,35 @@
+name: Newsletter-Entwurf in Kit
+
+# Legt eine Ausgabe von „Nachspielzeit“ als ENTWURF in Kit an. Gesendet wird nur von Hand in Kit.
+# Start: vom Dienstags-Autopiloten per REST (workflow_dispatch) oder von Hand unter „Actions“.
+on:
+  workflow_dispatch:
+    inputs:
+      datei:
+        description: "Pfad der Ausgabe, z. B. entwuerfe/newsletter/nachspielzeit-2026-12-09.md (leer = Testentwurf)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  entwurf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Qualitätsprüfung der Ausgabe
+        if: inputs.datei != ''
+        run: python -m pipeline.qualitaet "${{ inputs.datei }}"
+      - name: Entwurf in Kit anlegen
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          DATEI: ${{ inputs.datei }}
+        run: |
+          if [ -z "$DATEI" ]; then python -m pipeline.kit_entwurf --test; else python -m pipeline.kit_entwurf "$DATEI"; fi

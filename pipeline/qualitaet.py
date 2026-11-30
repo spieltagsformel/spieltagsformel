@@ -154,6 +154,8 @@ def pruefe_datei(pfad, wurzel="."):
     ist_website = pfad.replace("\\", "/").startswith("website/src/")
     ist_redaktion = "/redaktion/" in pfad.replace("\\", "/")
     ist_social = os.path.basename(pfad).startswith("social-")
+    # Newsletter „Nachspielzeit“: entwuerfe/newsletter/nachspielzeit-<saison>-<nr>.md (nr = zuletzt abgerechneter Spieltag)
+    m_nl = re.search(r"nachspielzeit-(\d{4}-\d{2})-(\d{2})\.md$", os.path.basename(pfad))
 
     for i, z in enumerate(zeilen, 1):
         for m in _BUCHMACHER_RE.finditer(z):
@@ -175,7 +177,7 @@ def pruefe_datei(pfad, wurzel="."):
     braucht_hinweis = False
     if ist_website:
         braucht_hinweis = "100-euro" in os.path.basename(pfad)
-    elif ist_social:
+    elif ist_social or m_nl:
         braucht_hinweis = bool(_EXPERIMENT_RE.search(inhalt))
     elif ist_redaktion or _DATEI_RE.search(os.path.basename(pfad)):
         braucht_hinweis = True
@@ -190,17 +192,26 @@ def pruefe_datei(pfad, wurzel="."):
 
     # Zahlen nur aus den Daten (Vor-/Nachberichte und ihre Social-Pakete)
     erlaubt = erlaubte_zahlen(pfad.replace("social-", ""), wurzel) if (ist_redaktion or ist_social) else None
+    streng = True
+    if m_nl:
+        # Newsletter: Zahlen aus dem abgerechneten und dem nächsten Spieltag. Nur Hinweis, weil die
+        # „Zahl der Woche“ auch aus der Saisontabelle kommen darf – der Gründer liest in Kit gegen.
+        saison, nr = m_nl.group(1), int(m_nl.group(2))
+        erlaubt = set()
+        for name in (f"nachbericht-{saison}-{nr:02d}.md", f"vorbericht-{saison}-{nr + 1:02d}.md"):
+            erlaubt |= erlaubte_zahlen(name, wurzel) or set()
+        streng = False
     if erlaubt is not None:
         for i, z in enumerate(zeilen, 1):
             for wert in _PROZENT_RE.findall(z):
                 if wert not in erlaubt:
-                    befunde.append(Befund(pfad, i, f"„{wert} %“ steht in keinem Datenpaket – Zahl prüfen"))
+                    befunde.append(Befund(pfad, i, f"„{wert} %“ steht in keinem Datenpaket – Zahl prüfen", fehler=streng))
             for wert in _DEZIMAL_RE.findall(z):
                 if wert not in erlaubt:
-                    befunde.append(Befund(pfad, i, f"„{wert}“ steht in keinem Datenpaket – Zahl prüfen"))
+                    befunde.append(Befund(pfad, i, f"„{wert}“ steht in keinem Datenpaket – Zahl prüfen", fehler=streng))
 
     # Offene Platzhalter in Redaktions-Entwürfen: nur Hinweis (werden vor der Veröffentlichung gefüllt)
-    if ist_redaktion:
+    if ist_redaktion or m_nl:
         offen = len(_PLATZHALTER_RE.findall(inhalt))
         if offen:
             befunde.append(Befund(pfad, 0, f"{offen} offene Stelle(n) [PRÜFEN]/[AUS DER REDAKTION] – vor dem Veröffentlichen füllen", fehler=False))

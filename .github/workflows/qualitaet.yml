@@ -1,8 +1,15 @@
 name: Qualitätsprüfung
 
-# Läuft bei jedem Pull Request, der Entwürfe oder die Website ändert.
-# Rotes Kreuz = vor dem Merge beheben. Regeln: QUALITAETSPRUEFUNG.md
+# Läuft bei jedem Pull Request und bei jedem direkten Push auf main (Autopiloten archivieren ihre
+# Texte seit 30.11.2026 ohne Pull Request), wenn Entwürfe oder die Website geändert werden.
+# Rotes Kreuz = beheben. Regeln: QUALITAETSPRUEFUNG.md
 on:
+  push:
+    branches: [main]
+    paths:
+      - "entwuerfe/**"
+      - "website/src/**"
+      - "pipeline/qualitaet.py"
   pull_request:
     paths:
       - "entwuerfe/**"
@@ -27,6 +34,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             git diff --name-only --diff-filter=ACMR "origin/${{ github.base_ref }}...HEAD" > geaendert.txt
+          elif [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            git diff --name-only --diff-filter=ACMR "${{ github.event.before }}" "${{ github.sha }}" > geaendert.txt
           else
             echo "--alle" > geaendert.txt
           fi
