@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=af167f385822536f -->
+<!-- vorbericht-auto sha=b2d3e849eeeeae6f -->
 # Die Formel sagt: Bayern vorn, Union – HSV offen
 
 *Vorbericht zum 12. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -15,9 +15,9 @@
 
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
 
-- **Schalke – Dortmund:** Formel 13 % · 23 % · 65 %, Markt 21 % · 23 % · 56 %
-- **Augsburg – Köln:** Formel 50 % · 27 % · 23 %, Markt 45 % · 25 % · 31 %
-- **Frankfurt – Bremen:** Formel 50 % · 27 % · 23 %, Markt 45 % · 24 % · 31 %
+- **Schalke – Dortmund:** Formel 13 % · 23 % · 65 %, Markt 21 % · 23 % · 57 %
+- **Frankfurt – Bremen:** Formel 50 % · 27 % · 23 %, Markt 45 % · 24 % · 30 %
+- **Augsburg – Köln:** Formel 50 % · 27 % · 23 %, Markt 46 % · 24 % · 30 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
 
@@ -34,7 +34,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Bayern Platz 2 (Form SUSUU) gegen Paderborn Platz 11 (Form SUUNS)
 - **Erwartete Tore:** 3,3 : 0,9
 - **Formel:** 79 % · 16 % · 5 % → Heimsieg
-- **Markt:** 80 % · 12 % · 8 % → Heimsieg
+- **Markt:** 79 % · 12 % · 9 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Freitagsspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Voraussichtliche Aufstellung Bayern:** [PRÜFEN: eigene Zusammenstellung aus mindestens zwei Quellen, verlinkt]
@@ -52,7 +52,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Union Platz 17 (Form UUNNN) gegen HSV Platz 14 (Form NNSNU)
 - **Erwartete Tore:** 1,5 : 1,2
 - **Formel:** 43 % · 28 % · 29 % → Heimsieg
-- **Markt:** 38 % · 27 % · 35 % → Heimsieg
+- **Markt:** 39 % · 28 % · 34 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Union: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · HSV: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -64,7 +64,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Leverkusen Platz 5 (Form NNSSS) gegen Gladbach Platz 18 (Form SUNNU)
 - **Erwartete Tore:** 2,6 : 1,1
 - **Formel:** 69 % · 21 % · 10 % → Heimsieg
-- **Markt:** 73 % · 15 % · 11 % → Heimsieg
+- **Markt:** 74 % · 15 % · 11 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Leverkusen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Gladbach: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -76,7 +76,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Augsburg Platz 8 (Form UNNSS) gegen Köln Platz 10 (Form UUNUS)
 - **Erwartete Tore:** 1,9 : 1,3
 - **Formel:** 50 % · 27 % · 23 % → Heimsieg
-- **Markt:** 45 % · 25 % · 31 % → Heimsieg
+- **Markt:** 46 % · 24 % · 30 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Augsburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Köln: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -100,7 +100,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Freiburg Platz 3 (Form NSSSU) gegen Hoffenheim Platz 15 (Form SNSNN)
 - **Erwartete Tore:** 2,0 : 1,3
 - **Formel:** 49 % · 27 % · 24 % → Heimsieg
-- **Markt:** 49 % · 24 % · 27 % → Heimsieg
+- **Markt:** 50 % · 24 % · 26 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Freiburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Hoffenheim: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -114,7 +114,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Frankfurt Platz 7 (Form NSUSU) gegen Bremen Platz 6 (Form SSNSU)
 - **Erwartete Tore:** 1,9 : 1,4
 - **Formel:** 50 % · 27 % · 23 % → Heimsieg
-- **Markt:** 45 % · 24 % · 31 % → Heimsieg
+- **Markt:** 45 % · 24 % · 30 % → Heimsieg
 - **Tabellen-Regel:** Remis
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Topspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Frankfurt: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Bremen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -130,7 +130,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Schalke Platz 16 (Form UNNUN) gegen Dortmund Platz 1 (Form SUSSN)
 - **Erwartete Tore:** 0,8 : 1,7
 - **Formel:** 13 % · 23 % · 65 % → Auswärtssieg
-- **Markt:** 21 % · 23 % · 56 % → Auswärtssieg
+- **Markt:** 21 % · 23 % · 57 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Schalke: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Dortmund: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -144,7 +144,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Elversberg Platz 13 (Form NSNNN) gegen Stuttgart Platz 9 (Form NSSUU)
 - **Erwartete Tore:** 1,5 : 2,0
 - **Formel:** 20 % · 26 % · 54 % → Auswärtssieg
-- **Markt:** 26 % · 22 % · 52 % → Auswärtssieg
+- **Markt:** 26 % · 22 % · 51 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Elversberg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Stuttgart: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
