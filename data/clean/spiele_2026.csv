@@ -105,7 +105,7 @@ id,saison,spieltag,anstoss_utc,anstoss_lokal,heim_id,heim,gast_id,gast,beendet,t
 83260,2026,12,2026-12-05T14:30:00Z,2026-12-05T15:30:00,95,FC Augsburg,65,1. FC Köln,True,2,0,0,0
 83261,2026,12,2026-12-05T14:30:00Z,2026-12-05T15:30:00,80,1. FC Union Berlin,100,Hamburger SV,True,1,2,1,1
 83259,2026,12,2026-12-05T17:30:00Z,2026-12-05T18:30:00,91,Eintracht Frankfurt,134,SV Werder Bremen,True,2,1,1,1
-83262,2026,12,2026-12-06T14:30:00Z,2026-12-06T15:30:00,9,FC Schalke 04,7,Borussia Dortmund,False,,,,
+83262,2026,12,2026-12-06T14:30:00Z,2026-12-06T15:30:00,9,FC Schalke 04,7,Borussia Dortmund,False,,,0,0
 83263,2026,12,2026-12-06T16:30:00Z,2026-12-06T17:30:00,198,SV 07 Elversberg,16,VfB Stuttgart,False,,,,
 83269,2026,13,2026-12-11T19:30:00Z,2026-12-11T20:30:00,100,Hamburger SV,9,FC Schalke 04,False,,,,
 83264,2026,13,2026-12-12T14:30:00Z,2026-12-12T15:30:00,7,Borussia Dortmund,95,FC Augsburg,False,,,,
