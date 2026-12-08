@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=0dfad6ae411862ef -->
+<!-- vorbericht-auto sha=0404a1b55abfffee -->
 # Die Formel sagt: Dortmund vorn, Mainz – Freiburg offen
 
 *Vorbericht zum 13. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -35,7 +35,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** HSV Platz 11 (Form NSNUS) gegen Schalke Platz 16 (Form NNUNN)
 - **Erwartete Tore:** 1,5 : 0,8
 - **Formel:** 46 % · 28 % · 26 % → Heimsieg
-- **Markt:** 41 % · 27 % · 32 % → Heimsieg
+- **Markt:** 42 % · 27 % · 32 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Freitagsspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Voraussichtliche Aufstellung HSV:** [PRÜFEN: eigene Zusammenstellung aus mindestens zwei Quellen, verlinkt]
@@ -119,7 +119,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Mainz Platz 9 (Form NNNSS) gegen Freiburg Platz 4 (Form SSSUU)
 - **Erwartete Tore:** 1,7 : 1,4
 - **Formel:** 37 % · 29 % · 35 % → Heimsieg (knapp)
-- **Markt:** 39 % · 27 % · 34 % → Heimsieg
+- **Markt:** 39 % · 26 % · 35 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Mainz: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Freiburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
