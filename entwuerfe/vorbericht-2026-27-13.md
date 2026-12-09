@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=0404a1b55abfffee -->
+<!-- vorbericht-auto sha=be32df0a327c4aee -->
 # Die Formel sagt: Dortmund vorn, Mainz – Freiburg offen
 
 *Vorbericht zum 13. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -16,9 +16,9 @@
 
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
 
+- **Hoffenheim – Bayern:** Formel 12 % · 22 % · 66 %, Markt 22 % · 20 % · 58 %
 - **Paderborn – Elversberg:** Formel 49 % · 27 % · 24 %, Markt 42 % · 25 % · 33 %
 - **Stuttgart – Union:** Formel 63 % · 24 % · 14 %, Markt 70 % · 17 % · 13 %
-- **Hoffenheim – Bayern:** Formel 12 % · 22 % · 66 %, Markt 18 % · 19 % · 63 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
 
@@ -119,7 +119,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Mainz Platz 9 (Form NNNSS) gegen Freiburg Platz 4 (Form SSSUU)
 - **Erwartete Tore:** 1,7 : 1,4
 - **Formel:** 37 % · 29 % · 35 % → Heimsieg (knapp)
-- **Markt:** 39 % · 26 % · 35 % → Heimsieg
+- **Markt:** 39 % · 26 % · 34 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Mainz: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Freiburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -133,7 +133,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Hoffenheim Platz 15 (Form NSNNU) gegen Bayern Platz 2 (Form USUUS)
 - **Erwartete Tore:** 1,4 : 2,6
 - **Formel:** 12 % · 22 % · 66 % → Auswärtssieg
-- **Markt:** 18 % · 19 % · 63 % → Auswärtssieg
+- **Markt:** 22 % · 20 % · 58 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Hoffenheim: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Bayern: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
