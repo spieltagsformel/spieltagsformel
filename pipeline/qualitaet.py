@@ -125,6 +125,7 @@ def erlaubte_zahlen(pfad, wurzel="."):
     quellen = [
         os.path.join(wurzel, "data", "spieltage", saison, f"{nr}.json"),
         os.path.join(wurzel, "data", "nachberichte", saison, f"{nr}.json"),
+        os.path.join(wurzel, "data", "zahl-der-woche", saison, f"{nr}.json"),
     ]
     gefunden = False
     for q in quellen:
