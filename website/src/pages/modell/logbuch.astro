@@ -1,10 +1,12 @@
 ---
 import Basis from "../../layouts/Basis.astro";
 import Bilanz from "../../components/Bilanz.astro";
-import { Content as Logbuch } from "../../../../MODELL-LOGBUCH.md";
+import { compiledContent } from "../../../../MODELL-LOGBUCH.md";
 import { waechterStand } from "../../lib/waechter.js";
 
 const w = waechterStand();
+// Die Überschrift der Markdown-Datei steht schon im Seitenkopf: nur eine h1 pro Seite.
+const logbuch = (await compiledContent()).replace(/<h1[^>]*>[\s\S]*?<\/h1>/, "");
 ---
 <Basis titel="Modell-Logbuch" art="kapitel" beschreibung="Jede Beobachtung und jede Änderung an der Formel – mit Datum, Grund und Wirkung. Dazu die laufende Bilanz gegen Markt und Vergleichsmodell."
   kopf={{ vorzeile: "Das Modell", vorzeileLink: "/modell", titel: "Modell-Logbuch", text: "Jede Beobachtung und jede Änderung an der Formel, mit Datum, Grund und Wirkung. Nach einem einzelnen Spieltag ändern wir nichts: Erst mehrere Spieltage zeigen, ob etwas Zufall ist oder ein Muster." }}>
@@ -21,9 +23,7 @@ const w = waechterStand();
     <div class="weit">
       <h2 id="eintraege" class="kapitel-titel">Einträge.</h2>
       <div class="spalte">
-        <article class="logbuch">
-          <Logbuch />
-        </article>
+        <article class="logbuch" set:html={logbuch} />
       </div>
     </div>
   </section>
