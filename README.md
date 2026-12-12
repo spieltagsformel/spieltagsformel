@@ -93,3 +93,9 @@ Einstellungen für Workers Builds: Stammverzeichnis `website`, Build-Befehl `npm
 ## Vorbericht-Entwurf
 
 `python -m pipeline.run vorbericht --saison 2026` schreibt `entwuerfe/vorbericht-<saison>-<nr>.md` für den nächsten Spieltag: alle Spiele nach Tagen und Anstoßzeiten, Formel vs. Markt vs. Tabellen-Regel, erwartete Tore, Form, TV-Hinweis (immer [PRÜFEN]) und Platzhalter [AUS DER REDAKTION]. Der Workflow aktualisiert den Entwurf täglich bis zum ersten Anpfiff – aber nur, solange er unbearbeitet ist (Kennung in der ersten Zeile). Wer den Entwurf bearbeitet, verliert also nichts. `--neu` erzwingt eine Neufassung.
+
+## Suchmaschinen und Launch
+
+Titel- und Beschreibungs-Vorlagen, strukturierte Daten und der Launch-Schalter stehen in `website/src/lib/seo.js`. Die Sitemap (`/sitemap.xml`) entsteht beim Build automatisch aus allen Seiten, außer Danke-Seiten und 404. `npm run seo` (im Ordner `website`, nach dem Build) prüft Titellänge (≤ 60), Beschreibung (≤ 155), genau eine h1 und die kanonische Adresse.
+
+**Am Launch-Tag:** In `website/src/lib/seo.js` `INDEXIEREN = true` setzen. Damit werden das robots-Meta-Tag und `robots.txt` (mit Verweis auf die Sitemap) freigegeben. Danach die Sitemap in der Google Search Console einreichen.

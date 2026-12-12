@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { SITE, INDEXIEREN, STANDARD_BESCHREIBUNG, seitentitel as titelVorlage, kuerzen } from "../lib/seo.js";
 
 interface Props {
   titel: string;
@@ -9,10 +10,19 @@ interface Props {
   art?: "start" | "kapitel" | "text";
   // Dunkler Seitenkopf über dem Inhalt (ersetzt die h1 der Seite)
   kopf?: { vorzeile?: string; vorzeileLink?: string; titel: string; text?: string };
+  // false = Seite nie in Suchmaschinen und nicht in der Sitemap (z. B. Danke-Seiten, 404)
+  indexieren?: boolean;
+  // Strukturierte Daten (JSON-LD), siehe src/lib/seo.js
+  schema?: object | object[];
 }
-const { titel, art = "text", kopf, beschreibung = "Bundesliga in Zahlen: Unsere Formel sagt jeden Spieltag voraus – vor Anpfiff eingefroren, danach ehrlich abgerechnet." } = Astro.props;
-const seitentitel = titel === "Spieltagsformel" ? "Spieltagsformel – Bundesliga in Zahlen" : `${titel} · Spieltagsformel`;
+const { titel, art = "text", kopf, beschreibung: roh = STANDARD_BESCHREIBUNG, indexieren = true, schema } = Astro.props;
+const seitentitel = titelVorlage(titel);
+const beschreibung = kuerzen(roh);
 const pfad = Astro.url.pathname.replace(/\/$/, "") || "/";
+const kanonisch = new URL(pfad === "/" ? "/" : `${pfad}/`, SITE).href;
+// Bis zum Launch: alles gesperrt. Danach: nur Seiten mit indexieren = false gesperrt.
+const robots = INDEXIEREN && indexieren ? "index, follow" : "noindex, nofollow";
+const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 const menue = [
   { href: "/", text: "Spieltag" },
   { href: "/modell", text: "Modell" },
@@ -27,8 +37,18 @@ const menue = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{seitentitel}</title>
     <meta name="description" content={beschreibung} />
-    <!-- Bis zum Launch nicht in Suchmaschinen aufnehmen -->
-    <meta name="robots" content="noindex, nofollow" />
+    <!-- Launch-Schalter: INDEXIEREN in src/lib/seo.js -->
+    <meta name="robots" content={robots} />
+    <link rel="canonical" href={kanonisch} />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <meta property="og:type" content={schemas.some((x) => x["@type"] === "BlogPosting") ? "article" : "website"} />
+    <meta property="og:site_name" content="Spieltagsformel" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content={seitentitel} />
+    <meta property="og:description" content={beschreibung} />
+    <meta property="og:url" content={kanonisch} />
+    <meta name="twitter:card" content="summary" />
+    {schemas.map((x) => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />

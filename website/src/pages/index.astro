@@ -10,6 +10,7 @@ import {
 } from "../lib/daten.js";
 import Bilanz from "../components/Bilanz.astro";
 import { KIT_URL } from "../lib/newsletter.js";
+import { startBeschreibung, websiteSchema } from "../lib/seo.js";
 
 const paket = neuestesPaket();
 const stand = paket ? new Intl.DateTimeFormat("de-DE", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" }).format(new Date(paket.erstellt)) : null;
@@ -37,7 +38,7 @@ const heldF = held ? werte(held.modell) : null;
 const heldM = held ? werte(held.markt) : null;
 
 ---
-<Basis titel="Spieltagsformel" art="start">
+<Basis titel="Spieltagsformel" art="start" beschreibung={startBeschreibung(paket)} schema={websiteSchema()}>
   <section class="buehne" aria-labelledby="held-titel">
     <div class="weit">
       {paket && <p class="vorzeile">{paket.spieltag}. Spieltag, {zeitraum(paket.spiele)}</p>}
