@@ -31,6 +31,7 @@ python -m pipeline.run fit --train-bis 2024 --mit-dc   # Elo- und Dixon-Coles-Pa
 python -m pipeline.run paket --saison 2026 --spieltag auto   # Datenpaket für den nächsten Spieltag (inkl. Modell)
 ODDS_API_KEY=… python -m pipeline.run quoten --saison 2026   # Marktwahrscheinlichkeiten ergänzen (The Odds API, 1 Credit)
 python -m pipeline.run nachbericht --saison 2026   # Abrechnung des letzten beendeten Spieltags + Textentwurf in entwuerfe/
+python -m pipeline.run zahl-der-woche --saison 2026   # drei Kandidaten „Zahl der Woche“ als Markdown-Block
 ```
 
 Alternativ in GitHub: Actions → „Daten abrufen“ → „Run workflow“.
@@ -50,6 +51,10 @@ Das Modell rechnet jeden Spieltag nur mit Spielen, die vor dem ersten Anstoß di
 ## Nachbericht
 
 `python -m pipeline.run nachbericht` vergleicht Formel, Markt und Tabellen-Regel mit den Ergebnissen (Treffer, RPS), findet die größte Fehlprognose und schreibt einen Entwurf nach `entwuerfe/nachbericht-<saison>-<spieltag>.md`. Platzhalter `[AUS DER REDAKTION: …]` füllt die Redaktion. Ein vorhandener Entwurf wird nicht überschrieben (außer mit `--neu`).
+
+## Zahl der Woche
+
+Der Nachbericht-Befehl rechnet danach automatisch drei Kandidaten für die „Zahl der Woche“ und speichert sie in `data/zahl-der-woche/<saison>/<spieltag>.json`. `python -m pipeline.run zahl-der-woche --saison 2026` gibt sie als fertigen Block für das Social-Paket und den Newsletter aus. Jeder Kandidat hat eine Zahl, einen Satz, den Rechenweg und die Quelle. Sortiert wird nach einer offen gelegten „Auffälligkeit“ (Regeln in `pipeline/zahl_der_woche.py`); was in der Vorwoche schon dran war, zählt weniger. Die Wahl trifft die Redaktion.
 
 ## Grafiken
 

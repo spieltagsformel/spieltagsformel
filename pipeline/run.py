@@ -210,9 +210,37 @@ def cmd_nachbericht(args):
         with open(pfad, "w", encoding="utf-8") as f:
             f.write(nachbericht.text(daten, zeilen, zusammen, gesamt, kurz))
         print(f"Entwurf geschrieben: {pfad}")
+    from datetime import datetime, timezone
+    from . import zahl_der_woche
+    zdw = zahl_der_woche.lauf(saison_txt, tag, kurz=kurz,
+                              erstellt=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    print(f"Zahl der Woche: {len(zdw['kandidaten'])} Kandidaten in data/zahl-der-woche/{saison_txt}/{tag:02d}.json")
     fz = zusammen["formel"]
     print(f"Spieltag {tag}: Formel {fz['treffer']}/{fz['n']}, Tabellen-Regel {zusammen['regel']['treffer']}/{zusammen['regel']['n']}"
           + (f", Markt {zusammen['markt']['treffer']}/{zusammen['markt']['n']}" if zusammen["markt"] else ""))
+
+
+def cmd_zahl_der_woche(args):
+    """Kandidaten aus vorhandenen Nachbericht-Daten neu rechnen und als Markdown ausgeben."""
+    from datetime import datetime, timezone
+    from . import zahl_der_woche
+    try:
+        from grafik.namen import kurz
+    except ImportError:
+        kurz = lambda n: n
+    saison_txt = f"{args.saison}-{str(args.saison + 1)[-2:]}"
+    ordner = f"data/nachberichte/{saison_txt}"
+    vorhanden = sorted(int(d[:2]) for d in os.listdir(ordner) if d.endswith(".json")) if os.path.isdir(ordner) else []
+    if not vorhanden:
+        print("Noch kein Nachbericht gerechnet – zuerst 'nachbericht' ausführen.")
+        return
+    tag = vorhanden[-1] if args.spieltag == "letzter" else int(args.spieltag)
+    if tag not in vorhanden:
+        print(f"Kein Nachbericht für Spieltag {tag}.")
+        return
+    d = zahl_der_woche.lauf(saison_txt, tag, kurz=kurz,
+                            erstellt=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    print(zahl_der_woche.als_markdown(d))
 
 
 def cmd_vorbericht(args):
@@ -295,6 +323,10 @@ def main(argv=None):
     n.add_argument("--spieltag", default="letzter", help="Zahl oder 'letzter'")
     n.add_argument("--neu", action="store_true", help="vorhandenen Entwurf überschreiben")
     n.set_defaults(func=cmd_nachbericht)
+    zw = sub.add_parser("zahl-der-woche", help="Drei Kandidaten für die Zahl der Woche (aus den Nachbericht-Daten)")
+    zw.add_argument("--saison", type=int, required=True)
+    zw.add_argument("--spieltag", default="letzter", help="Zahl oder 'letzter'")
+    zw.set_defaults(func=cmd_zahl_der_woche)
     v = sub.add_parser("vorbericht", help="Textentwurf für den nächsten Spieltag (bis zum ersten Anpfiff aktuell gehalten)")
     v.add_argument("--saison", type=int, required=True)
     v.add_argument("--spieltag", default="auto", help="Zahl oder 'auto'")

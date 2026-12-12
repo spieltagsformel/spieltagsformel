@@ -1,0 +1,102 @@
+{
+ "saison": "2026-27",
+ "spieltag": 12,
+ "erstellt": "2026-12-12T14:52:33+00:00",
+ "kandidaten": [
+  {
+   "typ": "rps_duell",
+   "bezug": "seit Start",
+   "zahl": "0,190 zu 0,190",
+   "satz": "der RPS von Formel und Markt nach 45 Spielen, gleich auf drei Nachkommastellen.",
+   "rechenweg": [
+    "RPS je Spiel = ½ · [(p_Heim − o_Heim)² + (p_Heim + p_Remis − o_Heim − o_Remis)²], o = 1 für den eingetretenen Ausgang, sonst 0",
+    "Mittelwert über 45 Spiele: Formel 0,19039, Markt 0,18974"
+   ],
+   "quelle": "data/nachberichte/2026-27/12.json → bilanz_seit_start.formel.rps / markt.rps",
+   "werte": {
+    "formel_rps": 0.19038628533333335,
+    "markt_rps": 0.18973525844444444,
+    "n": 45
+   },
+   "auffaelligkeit": 0.8,
+   "auffaelligkeit_roh": 0.8
+  },
+  {
+   "typ": "remis_luecke",
+   "bezug": "seit Start",
+   "zahl": "0 von 45",
+   "satz": "so oft war ein Remis der wahrscheinlichste Ausgang der Formel. Tatsächlich endeten 11 Spiele unentschieden.",
+   "rechenweg": [
+    "Spiele mit Remis als höchster Formel-Wahrscheinlichkeit: 0",
+    "Tatsächliche Remis: 11 von 45 (24 %)",
+    "Mittlere Remis-Wahrscheinlichkeit der Formel: 26 %"
+   ],
+   "quelle": "data/nachberichte/2026-27/12.json → bilanz_seit_start + alle Nachberichte der Saison (formel.tipp, ergebnis)",
+   "werte": {
+    "getippt": 0,
+    "real": 11,
+    "n": 45,
+    "anteil_real": 0.24444444444444444,
+    "p_remis_mittel": 0.25623999999999997
+   },
+   "auffaelligkeit": 0.586,
+   "auffaelligkeit_roh": 0.733,
+   "hinweis": "Stand schon in der Vorwoche zur Auswahl, zählt deshalb 80 %."
+  },
+  {
+   "typ": "favoriten",
+   "bezug": "Spieltag",
+   "zahl": "2 von 5",
+   "satz": "klaren Favoriten der Formel (mindestens 50 %) haben am 12. Spieltag nicht gewonnen.",
+   "rechenweg": [
+    "Favorit = Ausgang mit Formel-Wahrscheinlichkeit von mindestens 50 %",
+    "Favoriten: 5, davon nicht eingetreten: 2"
+   ],
+   "quelle": "data/nachberichte/2026-27/12.json → spiele[].formel.p, spiele[].formel.treffer",
+   "werte": {
+    "gestuerzt": 2,
+    "favoriten": 5
+   },
+   "auffaelligkeit": 0.48,
+   "auffaelligkeit_roh": 0.48
+  }
+ ],
+ "empfehlung": "rps_duell",
+ "weitere": [
+  {
+   "typ": "daneben",
+   "zahl": "15 %",
+   "auffaelligkeit": 0.46
+  },
+  {
+   "typ": "tore",
+   "zahl": "27 statt 30,2",
+   "auffaelligkeit": 0.318
+  },
+  {
+   "typ": "formel_markt",
+   "zahl": "9 Prozentpunkte",
+   "auffaelligkeit": 0.223
+  },
+  {
+   "typ": "heimvorteil",
+   "zahl": "47 %",
+   "auffaelligkeit": 0.136
+  },
+  {
+   "typ": "treffer_erwartet",
+   "zahl": "5 statt 5,2",
+   "auffaelligkeit": 0.061
+  }
+ ],
+ "regeln": {
+  "rps_duell": "gleich auf drei Nachkommastellen = 0,8; sonst Abstand / 0,02 × 0,6 (höchstens 0,9)",
+  "remis_luecke": "(tatsächliche Remis − getippte Remis) / Spiele × 3 (höchstens 0,85)",
+  "daneben": "1 − 3,5 × Wahrscheinlichkeit des eingetretenen Ausgangs",
+  "tore": "|Tore − erwartete Tore| / 8 (höchstens 0,9)",
+  "treffer_erwartet": "|Treffer − erwartete Treffer| / 3 (höchstens 0,8)",
+  "formel_markt": "größter Abstand Formel–Markt / 0,2 (höchstens 0,85)",
+  "favoriten": "gestürzte Favoriten / Favoriten × 1,2 (ab 3 Favoriten)",
+  "heimvorteil": "|Heimsieg-Anteil − mittlere Heimsieg-Wahrscheinlichkeit| × 4 (höchstens 0,7)"
+ }
+}
