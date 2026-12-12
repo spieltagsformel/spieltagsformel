@@ -1,75 +1,75 @@
 {
  "saison": "2026-27",
- "spiele": 46,
+ "spiele": 51,
  "gesamt": {
   "formel": {
-   "n": 46,
-   "rps": 0.19451685445652175,
-   "brier": 0.5741546984782608,
-   "treffer": 26,
-   "remis_vorhergesagt": 0.25670217391304345
+   "n": 51,
+   "rps": 0.19795155774509804,
+   "brier": 0.5778834325490196,
+   "treffer": 28,
+   "remis_vorhergesagt": 0.2565470588235294
   },
   "markt": {
-   "n": 46,
-   "rps": 0.1925610116304348,
-   "brier": 0.5719102989130436,
-   "treffer": 25,
-   "remis_vorhergesagt": 0.21938478260869565
+   "n": 51,
+   "rps": 0.19334894284313728,
+   "brier": 0.5700921325490196,
+   "treffer": 27,
+   "remis_vorhergesagt": 0.2195941176470588
   }
  },
  "letzte_3": {
   "formel": {
-   "n": 19,
-   "rps": 0.22963542368421055,
-   "brier": 0.6541133973684211,
-   "treffer": 8,
-   "remis_vorhergesagt": 0.2558526315789474
+   "n": 24,
+   "rps": 0.22961779958333337,
+   "brier": 0.645378895,
+   "treffer": 10,
+   "remis_vorhergesagt": 0.2557
   },
   "markt": {
-   "n": 19,
-   "rps": 0.21901703894736843,
-   "brier": 0.6362768084210526,
-   "treffer": 7,
-   "remis_vorhergesagt": 0.22523157894736842
+   "n": 24,
+   "rps": 0.21517972041666666,
+   "brier": 0.6190035154166668,
+   "treffer": 9,
+   "remis_vorhergesagt": 0.22445833333333332
   }
  },
  "weitere": {
   "dc-0.2": {
-   "n": 46,
-   "rps": 0.20313383043478261,
-   "brier": 0.59429883,
-   "treffer": 25,
-   "remis_vorhergesagt": 0.2256608695652174
+   "n": 51,
+   "rps": 0.20362340754901959,
+   "brier": 0.592013608627451,
+   "treffer": 27,
+   "remis_vorhergesagt": 0.22512745098039216
   }
  },
  "kalibrierung": [
   {
    "von": 0.0,
    "bis": 0.2,
-   "n": 22,
-   "vorhergesagt": 0.14068181818181819,
-   "eingetreten": 0.18181818181818182
+   "n": 24,
+   "vorhergesagt": 0.13960833333333333,
+   "eingetreten": 0.16666666666666666
   },
   {
    "von": 0.2,
    "bis": 0.4,
-   "n": 76,
-   "vorhergesagt": 0.27440131578947363,
-   "eingetreten": 0.25
+   "n": 84,
+   "vorhergesagt": 0.27210119047619047,
+   "eingetreten": 0.2619047619047619
   },
   {
    "von": 0.4,
    "bis": 0.6,
-   "n": 29,
-   "vorhergesagt": 0.49905172413793103,
-   "eingetreten": 0.5172413793103449
+   "n": 32,
+   "vorhergesagt": 0.4977625,
+   "eingetreten": 0.46875
   },
   {
    "von": 0.6,
    "bis": 0.8,
-   "n": 10,
-   "vorhergesagt": 0.6754,
-   "eingetreten": 0.8
+   "n": 12,
+   "vorhergesagt": 0.6700333333333334,
+   "eingetreten": 0.8333333333333334
   },
   {
    "von": 0.8,
