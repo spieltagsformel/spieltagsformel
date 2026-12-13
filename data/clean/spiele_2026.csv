@@ -115,7 +115,7 @@ id,saison,spieltag,anstoss_utc,anstoss_lokal,heim_id,heim,gast_id,gast,beendet,t
 83268,2026,13,2026-12-12T17:30:00Z,2026-12-12T18:30:00,87,Borussia Mönchengladbach,91,Eintracht Frankfurt,True,2,2,1,1
 83267,2026,13,2026-12-13T14:30:00Z,2026-12-13T15:30:00,81,1. FSV Mainz 05,112,SC Freiburg,True,1,4,1,2
 83266,2026,13,2026-12-13T16:30:00Z,2026-12-13T17:30:00,175,TSG Hoffenheim,40,FC Bayern München,True,3,1,1,1
-83271,2026,13,2026-12-13T18:30:00Z,2026-12-13T19:30:00,134,SV Werder Bremen,6,Bayer 04 Leverkusen,False,,,0,1
+83271,2026,13,2026-12-13T18:30:00Z,2026-12-13T19:30:00,134,SV Werder Bremen,6,Bayer 04 Leverkusen,True,0,3,0,1
 83273,2026,14,2026-12-18T19:30:00Z,2026-12-18T20:30:00,40,FC Bayern München,134,SV Werder Bremen,False,,,,
 83275,2026,14,2026-12-19T14:30:00Z,2026-12-19T15:30:00,6,Bayer 04 Leverkusen,91,Eintracht Frankfurt,False,,,,
 83277,2026,14,2026-12-19T14:30:00Z,2026-12-19T15:30:00,95,FC Augsburg,31,SC Paderborn 07,False,,,,

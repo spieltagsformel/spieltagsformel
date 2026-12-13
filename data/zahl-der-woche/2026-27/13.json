@@ -1,0 +1,99 @@
+{
+ "saison": "2026-27",
+ "spieltag": 13,
+ "erstellt": "2026-12-13T20:46:13+00:00",
+ "kandidaten": [
+  {
+   "typ": "tore",
+   "bezug": "Spieltag",
+   "zahl": "39 statt 29,2",
+   "satz": "Tore in 9 Spielen am 13. Spieltag. Unser Vergleichsmodell (Dixon-Coles) hatte 29,2 erwartet, es fielen also 9,8 Tore mehr.",
+   "rechenweg": [
+    "Gefallene Tore: Summe über 9 Spiele = 39",
+    "Erwartete Tore: Summe aus erwartete_tore (Heim + Gast) = 29,21"
+   ],
+   "quelle": "data/nachberichte/2026-27/13.json → spiele[].tore; data/spieltage/2026-27/13.json → spiele[].erwartete_tore",
+   "werte": {
+    "tore": 39,
+    "erwartet": 29.21,
+    "n": 9
+   },
+   "auffaelligkeit": 0.9,
+   "auffaelligkeit_roh": 0.9
+  },
+  {
+   "typ": "formel_markt",
+   "bezug": "Spieltag",
+   "zahl": "15 Prozentpunkte",
+   "satz": "so weit lagen Formel (66 %) und Markt (51 %) bei Hoffenheim – Bayern beim Auswärtssieg auseinander, mehr als bei jedem anderen Spiel. Am Ende (3:1) lag der Markt näher dran.",
+   "rechenweg": [
+    "Für jedes Spiel und jeden Ausgang: |Formel − Markt|",
+    "Größter Abstand: Hoffenheim – Bayern, Auswärtssieg: 66 % − 51 %",
+    "Näher dran = höhere Wahrscheinlichkeit für den eingetretenen Ausgang (Heimsieg): Formel 12 %, Markt 27 %"
+   ],
+   "quelle": "data/nachberichte/2026-27/13.json → spiele[].formel.p, spiele[].markt.p",
+   "werte": {
+    "p_formel": 0.6583,
+    "p_markt": 0.5077,
+    "abstand": 0.15059999999999996
+   },
+   "auffaelligkeit": 0.753,
+   "auffaelligkeit_roh": 0.753
+  },
+  {
+   "typ": "daneben",
+   "bezug": "Spieltag",
+   "zahl": "12 %",
+   "satz": "so viel gab die Formel dem Heimsieg von Hoffenheim gegen Bayern (3:1), der niedrigste Wert für einen eingetretenen Ausgang am 13. Spieltag. Der Markt hatte 27 %.",
+   "rechenweg": [
+    "Für jedes Spiel: Formel-Wahrscheinlichkeit des eingetretenen Ausgangs (Heimsieg)",
+    "Kleinster Wert am Spieltag: Hoffenheim – Bayern mit 12 %"
+   ],
+   "quelle": "data/nachberichte/2026-27/13.json → zusammenfassung.daneben.formel.p_ergebnis",
+   "werte": {
+    "p_formel": 0.1184,
+    "p_markt": 0.2676
+   },
+   "auffaelligkeit": 0.586,
+   "auffaelligkeit_roh": 0.586
+  }
+ ],
+ "empfehlung": "tore",
+ "weitere": [
+  {
+   "typ": "treffer_erwartet",
+   "zahl": "3 statt 4,8",
+   "auffaelligkeit": 0.583
+  },
+  {
+   "typ": "remis_luecke",
+   "zahl": "0 von 54",
+   "auffaelligkeit": 0.534
+  },
+  {
+   "typ": "favoriten",
+   "zahl": "2 von 5",
+   "auffaelligkeit": 0.384
+  },
+  {
+   "typ": "heimvorteil",
+   "zahl": "46 %",
+   "auffaelligkeit": 0.156
+  },
+  {
+   "typ": "rps_duell",
+   "zahl": "0,206 zu 0,198",
+   "auffaelligkeit": 0.116
+  }
+ ],
+ "regeln": {
+  "rps_duell": "gleich auf drei Nachkommastellen = 0,8; sonst Abstand / 0,02 × 0,6 (höchstens 0,9)",
+  "remis_luecke": "(tatsächliche Remis − getippte Remis) / Spiele × 3 (höchstens 0,85)",
+  "daneben": "1 − 3,5 × Wahrscheinlichkeit des eingetretenen Ausgangs",
+  "tore": "|Tore − erwartete Tore| / 8 (höchstens 0,9)",
+  "treffer_erwartet": "|Treffer − erwartete Treffer| / 3 (höchstens 0,8)",
+  "formel_markt": "größter Abstand Formel–Markt / 0,2 (höchstens 0,85)",
+  "favoriten": "gestürzte Favoriten / Favoriten × 1,2 (ab 3 Favoriten)",
+  "heimvorteil": "|Heimsieg-Anteil − mittlere Heimsieg-Wahrscheinlichkeit| × 4 (höchstens 0,7)"
+ }
+}
