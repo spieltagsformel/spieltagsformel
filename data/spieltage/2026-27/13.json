@@ -1,7 +1,7 @@
 {
  "saison": "2026-27",
  "spieltag": 13,
- "erstellt": "2026-12-13T04:56:19+00:00",
+ "erstellt": "2026-12-13T20:02:31+00:00",
  "quellen": [
   {
    "name": "OpenLigaDB",
@@ -470,7 +470,11 @@
     "buchmacher": 23,
     "abruf": "2026-12-13T04:56:20+00:00"
    },
-   "ergebnis": null
+   "ergebnis": {
+    "heim": 1,
+    "gast": 4
+   },
+   "eingefroren": "2026-12-13T04:56:19+00:00"
   },
   {
    "id": 83266,
@@ -511,7 +515,11 @@
     "buchmacher": 23,
     "abruf": "2026-12-13T04:56:20+00:00"
    },
-   "ergebnis": null
+   "ergebnis": {
+    "heim": 3,
+    "gast": 1
+   },
+   "eingefroren": "2026-12-13T04:56:19+00:00"
   },
   {
    "id": 83271,
@@ -552,7 +560,8 @@
     "buchmacher": 23,
     "abruf": "2026-12-13T04:56:20+00:00"
    },
-   "ergebnis": null
+   "ergebnis": null,
+   "eingefroren": "2026-12-13T04:56:19+00:00"
   }
  ]
 }
