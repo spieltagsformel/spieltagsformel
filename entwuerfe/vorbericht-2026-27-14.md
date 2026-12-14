@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=8c3f202ab2ad92e2 -->
+<!-- vorbericht-auto sha=7b4cadbced3764ac -->
 # Die Formel sagt: Bayern vorn, Freiburg – Stuttgart offen
 
 *Vorbericht zum 14. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -16,7 +16,7 @@
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
 
 - **Leipzig – Dortmund:** Formel 31 % · 28 % · 40 %, Markt 43 % · 24 % · 34 %
-- **Union – Hoffenheim:** Formel 30 % · 28 % · 42 %, Markt 25 % · 23 % · 53 %
+- **Union – Hoffenheim:** Formel 30 % · 28 % · 42 %, Markt 25 % · 23 % · 52 %
 - **Augsburg – Paderborn:** Formel 48 % · 27 % · 24 %, Markt 58 % · 21 % · 21 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
@@ -34,7 +34,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Bayern Platz 4 (Form SUUSN) gegen Bremen Platz 7 (Form NSUNN)
 - **Erwartete Tore:** 3,1 : 1,0
 - **Formel:** 77 % · 17 % · 6 % → Heimsieg
-- **Markt:** 69 % · 17 % · 14 % → Heimsieg
+- **Markt:** 70 % · 16 % · 13 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Freitagsspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Voraussichtliche Aufstellung Bayern:** [PRÜFEN: eigene Zusammenstellung aus mindestens zwei Quellen, verlinkt]
@@ -52,7 +52,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Mainz Platz 12 (Form NNSSN) gegen Köln Platz 11 (Form NUSNS)
 - **Erwartete Tore:** 1,8 : 1,4
 - **Formel:** 49 % · 27 % · 24 % → Heimsieg
-- **Markt:** 50 % · 24 % · 26 % → Heimsieg
+- **Markt:** 49 % · 24 % · 27 % → Heimsieg
 - **Tabellen-Regel:** Remis
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Mainz: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Köln: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -64,7 +64,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Leverkusen Platz 2 (Form SSSSS) gegen Frankfurt Platz 6 (Form USUSU)
 - **Erwartete Tore:** 2,5 : 1,3
 - **Formel:** 59 % · 25 % · 17 % → Heimsieg
-- **Markt:** 64 % · 18 % · 18 % → Heimsieg
+- **Markt:** 65 % · 18 % · 17 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Leverkusen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Frankfurt: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -132,7 +132,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Union Platz 17 (Form NNNNN) gegen Hoffenheim Platz 13 (Form SNNUS)
 - **Erwartete Tore:** 1,4 : 1,6
 - **Formel:** 30 % · 28 % · 42 % → Auswärtssieg
-- **Markt:** 25 % · 23 % · 53 % → Auswärtssieg
+- **Markt:** 25 % · 23 % · 52 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Union: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Hoffenheim: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
