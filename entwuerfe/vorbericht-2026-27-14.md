@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=c16374620fd97cb4 -->
+<!-- vorbericht-auto sha=685c97a1c9db5020 -->
 # Die Formel sagt: Bayern vorn, Freiburg – Stuttgart offen
 
 *Vorbericht zum 14. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -16,7 +16,7 @@
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
 
 - **Leipzig – Dortmund:** Formel 31 % · 28 % · 40 %, Markt 43 % · 24 % · 34 %
-- **Union – Hoffenheim:** Formel 30 % · 28 % · 42 %, Markt 25 % · 22 % · 53 %
+- **Union – Hoffenheim:** Formel 30 % · 28 % · 42 %, Markt 24 % · 22 % · 53 %
 - **Augsburg – Paderborn:** Formel 48 % · 27 % · 24 %, Markt 58 % · 21 % · 21 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
@@ -118,7 +118,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Freiburg Platz 3 (Form SSUUS) gegen Stuttgart Platz 10 (Form SUUNS)
 - **Erwartete Tore:** 1,8 : 1,4
 - **Formel:** 40 % · 28 % · 32 % → Heimsieg
-- **Markt:** 48 % · 25 % · 27 % → Heimsieg
+- **Markt:** 49 % · 25 % · 27 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Freiburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Stuttgart: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -132,7 +132,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Union Platz 17 (Form NNNNN) gegen Hoffenheim Platz 13 (Form SNNUS)
 - **Erwartete Tore:** 1,4 : 1,6
 - **Formel:** 30 % · 28 % · 42 % → Auswärtssieg
-- **Markt:** 25 % · 22 % · 53 % → Auswärtssieg
+- **Markt:** 24 % · 22 % · 53 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Union: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Hoffenheim: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
