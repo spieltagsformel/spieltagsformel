@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=685c97a1c9db5020 -->
+<!-- vorbericht-auto sha=0a0029d58e7640c0 -->
 # Die Formel sagt: Bayern vorn, Freiburg – Stuttgart offen
 
 *Vorbericht zum 14. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -15,7 +15,7 @@
 
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
 
-- **Leipzig – Dortmund:** Formel 31 % · 28 % · 40 %, Markt 43 % · 24 % · 34 %
+- **Leipzig – Dortmund:** Formel 31 % · 28 % · 40 %, Markt 44 % · 24 % · 33 %
 - **Union – Hoffenheim:** Formel 30 % · 28 % · 42 %, Markt 24 % · 22 % · 53 %
 - **Augsburg – Paderborn:** Formel 48 % · 27 % · 24 %, Markt 58 % · 21 % · 21 %
 
@@ -102,7 +102,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Leipzig Platz 5 (Form SSUNN) gegen Dortmund Platz 1 (Form SSNSS)
 - **Erwartete Tore:** 1,7 : 1,6
 - **Formel:** 31 % · 28 % · 40 % → Auswärtssieg
-- **Markt:** 43 % · 24 % · 34 % → Heimsieg
+- **Markt:** 44 % · 24 % · 33 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Topspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Leipzig: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Dortmund: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
