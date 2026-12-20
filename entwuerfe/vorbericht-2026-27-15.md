@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=5d088cfec5f676a1 -->
+<!-- vorbericht-auto sha=81b18ad1a4652f03 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -144,7 +144,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** HSV Platz 14 (Form NUSNU) gegen Leverkusen Platz 1 (Form SSSSS)
 - **Erwartete Tore:** 1,2 : 2,0
 - **Formel:** 15 % · 24 % · 61 % → Auswärtssieg
-- **Markt:** 18 % · 19 % · 63 % → Auswärtssieg
+- **Markt:** 17 % · 19 % · 64 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** HSV: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Leverkusen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
