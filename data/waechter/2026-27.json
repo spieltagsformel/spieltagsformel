@@ -1,45 +1,45 @@
 {
  "saison": "2026-27",
- "spiele": 59,
+ "spiele": 60,
  "gesamt": {
   "formel": {
-   "n": 59,
-   "rps": 0.19814383135593222,
-   "brier": 0.577567193220339,
+   "n": 60,
+   "rps": 0.20014064233333334,
+   "brier": 0.5798824108333334,
    "treffer": 32,
-   "remis_vorhergesagt": 0.25598983050847457
+   "remis_vorhergesagt": 0.25645666666666667
   },
   "markt": {
-   "n": 59,
-   "rps": 0.19041185381355932,
-   "brier": 0.563634003220339,
-   "treffer": 31,
-   "remis_vorhergesagt": 0.21936101694915253
+   "n": 60,
+   "rps": 0.18984735575,
+   "brier": 0.5602372095,
+   "treffer": 32,
+   "remis_vorhergesagt": 0.21930833333333333
   }
  },
  "letzte_3": {
   "formel": {
-   "n": 23,
-   "rps": 0.22092886304347825,
-   "brier": 0.5836879465217392,
+   "n": 24,
+   "rps": 0.2249715141666667,
+   "brier": 0.5892209591666667,
    "treffer": 11,
-   "remis_vorhergesagt": 0.251
+   "remis_vorhergesagt": 0.252375
   },
   "markt": {
-   "n": 23,
-   "rps": 0.19656575217391303,
-   "brier": 0.5336289265217392,
-   "treffer": 11,
-   "remis_vorhergesagt": 0.2207391304347826
+   "n": 24,
+   "rps": 0.19489809458333332,
+   "brier": 0.52638715375,
+   "treffer": 12,
+   "remis_vorhergesagt": 0.22055
   }
  },
  "weitere": {
   "dc-0.2": {
-   "n": 59,
-   "rps": 0.20408974677966102,
-   "brier": 0.5923977779661017,
-   "treffer": 31,
-   "remis_vorhergesagt": 0.2228406779661017
+   "n": 60,
+   "rps": 0.20481257708333336,
+   "brier": 0.5917520341666667,
+   "treffer": 32,
+   "remis_vorhergesagt": 0.22316833333333333
   }
  },
  "kalibrierung": [
@@ -53,16 +53,16 @@
   {
    "von": 0.2,
    "bis": 0.4,
-   "n": 97,
-   "vorhergesagt": 0.27209484536082473,
-   "eingetreten": 0.25773195876288657
+   "n": 99,
+   "vorhergesagt": 0.2726212121212121,
+   "eingetreten": 0.26262626262626265
   },
   {
    "von": 0.4,
    "bis": 0.6,
-   "n": 37,
-   "vorhergesagt": 0.4986405405405405,
-   "eingetreten": 0.4864864864864865
+   "n": 38,
+   "vorhergesagt": 0.4961394736842106,
+   "eingetreten": 0.47368421052631576
   },
   {
    "von": 0.6,
@@ -79,7 +79,12 @@
    "eingetreten": 0.0
   }
  ],
- "meldungen": [],
+ "meldungen": [
+  {
+   "art": "hinweis",
+   "text": "Letzte 3 Spieltage: Formel hinter dem Markt (RPS 0.225 gegen 0.195) – beobachten, nichts ändern."
+  }
+ ],
  "schwellen": {
   "min_spiele_bilanz": 27,
   "rps_rueckstand": 0.015,

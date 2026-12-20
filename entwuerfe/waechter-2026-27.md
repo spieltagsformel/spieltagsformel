@@ -1,18 +1,22 @@
 # Modell-Wächter 2026/27
 
-**Stand:** 59 beendete Spiele aus Spieltag 8, 9, 10, 11, 12, 13, 14 · **Ampel:** 🟢 Alles im Rahmen
+**Stand:** 60 beendete Spiele aus Spieltag 8, 9, 10, 11, 12, 13, 14 · **Ampel:** 🟡 Hinweis
 
 Der Wächter ändert nichts am Modell. Er meldet nur – entschieden wird im Modell-Logbuch, frühestens nach mehreren Spieltagen.
+
+## Meldungen
+
+- **Hinweis:** Letzte 3 Spieltage: Formel hinter dem Markt (RPS 0.225 gegen 0.195) – beobachten, nichts ändern.
 
 ## Bilanz
 
 | Modell | Spiele | RPS | Brier | Treffer | Ø Remis |
 |---|---|---|---|---|---|
-| Formel | 59 | 0,198 | 0,578 | 32 | 26 % |
-| Markt | 59 | 0,190 | 0,564 | 31 | 22 % |
-| Dixon-Coles v0.2 | 59 | 0,204 | 0,592 | 31 | 22 % |
+| Formel | 60 | 0,200 | 0,580 | 32 | 26 % |
+| Markt | 60 | 0,190 | 0,560 | 32 | 22 % |
+| Dixon-Coles v0.2 | 60 | 0,205 | 0,592 | 32 | 22 % |
 
-Tatsächliche Remis: 14 von 59. RPS und Brier: kleiner ist besser.
+Tatsächliche Remis: 14 von 60. RPS und Brier: kleiner ist besser.
 
 ## Kalibrierung der Formel
 
@@ -21,8 +25,8 @@ Wie oft trat ein Ausgang ein, dem die Formel eine bestimmte Wahrscheinlichkeit g
 | Stufe | Anzahl | vorhergesagt | eingetreten |
 |---|---|---|---|
 | 0–20 % | 28 | 14 % | 18 % |
-| 20–40 % | 97 | 27 % | 26 % |
-| 40–60 % | 37 | 50 % | 49 % |
+| 20–40 % | 99 | 27 % | 26 % |
+| 40–60 % | 38 | 50 % | 47 % |
 | 60–80 % | 14 | 68 % | 79 % |
 | 80–100 % | 1 | 82 % | 0 % |
 
