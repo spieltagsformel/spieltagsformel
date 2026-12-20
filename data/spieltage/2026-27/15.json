@@ -1,0 +1,534 @@
+{
+ "saison": "2026-27",
+ "spieltag": 15,
+ "erstellt": "2026-12-20T20:46:53+00:00",
+ "quellen": [
+  {
+   "name": "OpenLigaDB",
+   "url": "https://www.openligadb.de",
+   "lizenz": "ODbL 1.0"
+  },
+  {
+   "name": "The Odds API (margenbereinigte Durchschnittsquoten)",
+   "url": "https://the-odds-api.com"
+  }
+ ],
+ "hinweise": [],
+ "tabelle_vor_spieltag": [
+  {
+   "platz": 1,
+   "team": "Bayer 04 Leverkusen",
+   "spiele": 14,
+   "punkte": 31,
+   "tore": 36,
+   "gegentore": 20
+  },
+  {
+   "platz": 2,
+   "team": "SC Freiburg",
+   "spiele": 14,
+   "punkte": 30,
+   "tore": 30,
+   "gegentore": 15
+  },
+  {
+   "platz": 3,
+   "team": "Borussia Dortmund",
+   "spiele": 14,
+   "punkte": 30,
+   "tore": 23,
+   "gegentore": 13
+  },
+  {
+   "platz": 4,
+   "team": "FC Bayern München",
+   "spiele": 14,
+   "punkte": 29,
+   "tore": 34,
+   "gegentore": 13
+  },
+  {
+   "platz": 5,
+   "team": "RB Leipzig",
+   "spiele": 14,
+   "punkte": 25,
+   "tore": 38,
+   "gegentore": 23
+  },
+  {
+   "platz": 6,
+   "team": "FC Augsburg",
+   "spiele": 14,
+   "punkte": 21,
+   "tore": 34,
+   "gegentore": 27
+  },
+  {
+   "platz": 7,
+   "team": "SV 07 Elversberg",
+   "spiele": 14,
+   "punkte": 20,
+   "tore": 27,
+   "gegentore": 28
+  },
+  {
+   "platz": 8,
+   "team": "Eintracht Frankfurt",
+   "spiele": 14,
+   "punkte": 20,
+   "tore": 23,
+   "gegentore": 29
+  },
+  {
+   "platz": 9,
+   "team": "SV Werder Bremen",
+   "spiele": 14,
+   "punkte": 19,
+   "tore": 25,
+   "gegentore": 25
+  },
+  {
+   "platz": 10,
+   "team": "TSG Hoffenheim",
+   "spiele": 14,
+   "punkte": 19,
+   "tore": 25,
+   "gegentore": 25
+  },
+  {
+   "platz": 11,
+   "team": "1. FC Köln",
+   "spiele": 14,
+   "punkte": 17,
+   "tore": 22,
+   "gegentore": 20
+  },
+  {
+   "platz": 12,
+   "team": "1. FSV Mainz 05",
+   "spiele": 14,
+   "punkte": 17,
+   "tore": 27,
+   "gegentore": 30
+  },
+  {
+   "platz": 13,
+   "team": "VfB Stuttgart",
+   "spiele": 14,
+   "punkte": 17,
+   "tore": 22,
+   "gegentore": 25
+  },
+  {
+   "platz": 14,
+   "team": "Hamburger SV",
+   "spiele": 14,
+   "punkte": 17,
+   "tore": 14,
+   "gegentore": 29
+  },
+  {
+   "platz": 15,
+   "team": "SC Paderborn 07",
+   "spiele": 14,
+   "punkte": 13,
+   "tore": 19,
+   "gegentore": 24
+  },
+  {
+   "platz": 16,
+   "team": "FC Schalke 04",
+   "spiele": 14,
+   "punkte": 13,
+   "tore": 11,
+   "gegentore": 22
+  },
+  {
+   "platz": 17,
+   "team": "1. FC Union Berlin",
+   "spiele": 14,
+   "punkte": 7,
+   "tore": 12,
+   "gegentore": 37
+  },
+  {
+   "platz": 18,
+   "team": "Borussia Mönchengladbach",
+   "spiele": 14,
+   "punkte": 6,
+   "tore": 19,
+   "gegentore": 36
+  }
+ ],
+ "spiele": [
+  {
+   "id": 83282,
+   "anstoss_utc": "2027-01-08T19:30:00Z",
+   "anstoss_lokal": "2027-01-08T20:30:00",
+   "heim": "Borussia Dortmund",
+   "gast": "1. FSV Mainz 05",
+   "tv": null,
+   "platz_heim": 3,
+   "platz_gast": 12,
+   "form_heim": "SNSSN",
+   "form_gast": "NSSNU",
+   "vergleich": {
+    "tabellenplatz": "heim",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.659,
+    "p_remis": 0.223,
+    "p_gast": 0.1179
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.6311,
+     "p_remis": 0.2079,
+     "p_gast": 0.161
+    }
+   },
+   "erwartete_tore": {
+    "heim": 2.16,
+    "gast": 1.01
+   },
+   "markt": {
+    "p_heim": 0.5705,
+    "p_remis": 0.2187,
+    "p_gast": 0.2108,
+    "buchmacher": 10,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83283,
+   "anstoss_utc": "2027-01-09T14:30:00Z",
+   "anstoss_lokal": "2027-01-09T15:30:00",
+   "heim": "VfB Stuttgart",
+   "gast": "FC Augsburg",
+   "tv": null,
+   "platz_heim": 13,
+   "platz_gast": 6,
+   "form_heim": "UUNSN",
+   "form_gast": "SSSNS",
+   "vergleich": {
+    "tabellenplatz": "gast",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.5286,
+    "p_remis": 0.2645,
+    "p_gast": 0.2068
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.5403,
+     "p_remis": 0.2132,
+     "p_gast": 0.2465
+    }
+   },
+   "erwartete_tore": {
+    "heim": 2.2,
+    "gast": 1.45
+   },
+   "markt": {
+    "p_heim": 0.5228,
+    "p_remis": 0.2095,
+    "p_gast": 0.2677,
+    "buchmacher": 10,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83284,
+   "anstoss_utc": "2027-01-09T14:30:00Z",
+   "anstoss_lokal": "2027-01-09T15:30:00",
+   "heim": "TSG Hoffenheim",
+   "gast": "SV 07 Elversberg",
+   "tv": null,
+   "platz_heim": 10,
+   "platz_gast": 7,
+   "form_heim": "NNUSS",
+   "form_gast": "NNSSU",
+   "vergleich": {
+    "tabellenplatz": "gast",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.5573,
+    "p_remis": 0.2572,
+    "p_gast": 0.1855
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.5487,
+     "p_remis": 0.2054,
+     "p_gast": 0.2459
+    }
+   },
+   "erwartete_tore": {
+    "heim": 2.32,
+    "gast": 1.53
+   },
+   "markt": {
+    "p_heim": 0.5605,
+    "p_remis": 0.2091,
+    "p_gast": 0.2304,
+    "buchmacher": 11,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83285,
+   "anstoss_utc": "2027-01-09T14:30:00Z",
+   "anstoss_lokal": "2027-01-09T15:30:00",
+   "heim": "Eintracht Frankfurt",
+   "gast": "FC Schalke 04",
+   "tv": null,
+   "platz_heim": 8,
+   "platz_gast": 16,
+   "form_heim": "SUSUN",
+   "form_gast": "UNNSS",
+   "vergleich": {
+    "tabellenplatz": "heim",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.5766,
+    "p_remis": 0.2517,
+    "p_gast": 0.1717
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.5907,
+     "p_remis": 0.2262,
+     "p_gast": 0.183
+    }
+   },
+   "erwartete_tore": {
+    "heim": 1.97,
+    "gast": 1.01
+   },
+   "markt": {
+    "p_heim": 0.5928,
+    "p_remis": 0.2099,
+    "p_gast": 0.1973,
+    "buchmacher": 11,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83288,
+   "anstoss_utc": "2027-01-09T14:30:00Z",
+   "anstoss_lokal": "2027-01-09T15:30:00",
+   "heim": "1. FC Köln",
+   "gast": "SC Freiburg",
+   "tv": null,
+   "platz_heim": 11,
+   "platz_gast": 2,
+   "form_heim": "USNSU",
+   "form_gast": "SUUSS",
+   "vergleich": {
+    "tabellenplatz": "gast",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.273,
+    "p_remis": 0.2796,
+    "p_gast": 0.4474
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.3808,
+     "p_remis": 0.2566,
+     "p_gast": 0.3626
+    }
+   },
+   "erwartete_tore": {
+    "heim": 1.51,
+    "gast": 1.47
+   },
+   "markt": {
+    "p_heim": 0.3159,
+    "p_remis": 0.2669,
+    "p_gast": 0.4172,
+    "buchmacher": 11,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83290,
+   "anstoss_utc": "2027-01-09T14:30:00Z",
+   "anstoss_lokal": "2027-01-09T15:30:00",
+   "heim": "SC Paderborn 07",
+   "gast": "RB Leipzig",
+   "tv": null,
+   "platz_heim": 15,
+   "platz_gast": 5,
+   "form_heim": "NSNNN",
+   "form_gast": "SUNNS",
+   "vergleich": {
+    "tabellenplatz": "gast",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.224,
+    "p_remis": 0.2695,
+    "p_gast": 0.5065
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.2905,
+     "p_remis": 0.2316,
+     "p_gast": 0.4779
+    }
+   },
+   "erwartete_tore": {
+    "heim": 1.47,
+    "gast": 1.92
+   },
+   "markt": {
+    "p_heim": 0.202,
+    "p_remis": 0.1963,
+    "p_gast": 0.6017,
+    "buchmacher": 11,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83286,
+   "anstoss_utc": "2027-01-09T17:30:00Z",
+   "anstoss_lokal": "2027-01-09T18:30:00",
+   "heim": "Borussia Mönchengladbach",
+   "gast": "FC Bayern München",
+   "tv": null,
+   "platz_heim": 18,
+   "platz_gast": 4,
+   "form_heim": "NUNUN",
+   "form_gast": "UUSNS",
+   "vergleich": {
+    "tabellenplatz": "gast",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.0799,
+    "p_remis": 0.1928,
+    "p_gast": 0.7273
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.1455,
+     "p_remis": 0.1721,
+     "p_gast": 0.6824
+    }
+   },
+   "erwartete_tore": {
+    "heim": 1.2,
+    "gast": 2.67
+   },
+   "markt": {
+    "p_heim": 0.1331,
+    "p_remis": 0.1558,
+    "p_gast": 0.7112,
+    "buchmacher": 10,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83289,
+   "anstoss_utc": "2027-01-10T14:30:00Z",
+   "anstoss_lokal": "2027-01-10T15:30:00",
+   "heim": "SV Werder Bremen",
+   "gast": "1. FC Union Berlin",
+   "tv": null,
+   "platz_heim": 9,
+   "platz_gast": 17,
+   "form_heim": "SUNNN",
+   "form_gast": "NNNNN",
+   "vergleich": {
+    "tabellenplatz": "heim",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.5059,
+    "p_remis": 0.2696,
+    "p_gast": 0.2245
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.5677,
+     "p_remis": 0.2312,
+     "p_gast": 0.2011
+    }
+   },
+   "erwartete_tore": {
+    "heim": 1.93,
+    "gast": 1.07
+   },
+   "markt": {
+    "p_heim": 0.6007,
+    "p_remis": 0.2085,
+    "p_gast": 0.1909,
+    "buchmacher": 11,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  },
+  {
+   "id": 83287,
+   "anstoss_utc": "2027-01-10T16:30:00Z",
+   "anstoss_lokal": "2027-01-10T17:30:00",
+   "heim": "Hamburger SV",
+   "gast": "Bayer 04 Leverkusen",
+   "tv": null,
+   "platz_heim": 14,
+   "platz_gast": 1,
+   "form_heim": "NUSNU",
+   "form_gast": "SSSSS",
+   "vergleich": {
+    "tabellenplatz": "gast",
+    "community": null
+   },
+   "modell": {
+    "version": "elo-0.1",
+    "p_heim": 0.1467,
+    "p_remis": 0.24,
+    "p_gast": 0.6133
+   },
+   "weitere_modelle": {
+    "dc-0.2": {
+     "p_heim": 0.2316,
+     "p_remis": 0.2299,
+     "p_gast": 0.5385
+    }
+   },
+   "erwartete_tore": {
+    "heim": 1.23,
+    "gast": 1.96
+   },
+   "markt": {
+    "p_heim": 0.1761,
+    "p_remis": 0.1928,
+    "p_gast": 0.6311,
+    "buchmacher": 11,
+    "abruf": "2026-12-20T20:46:53+00:00"
+   },
+   "ergebnis": null
+  }
+ ]
+}

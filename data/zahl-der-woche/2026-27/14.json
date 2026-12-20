@@ -1,0 +1,100 @@
+{
+ "saison": "2026-27",
+ "spieltag": 14,
+ "erstellt": "2026-12-20T20:46:56+00:00",
+ "kandidaten": [
+  {
+   "typ": "formel_markt",
+   "bezug": "Spieltag",
+   "zahl": "20 Prozentpunkte",
+   "satz": "so weit lagen Formel (31 %) und Markt (51 %) bei Leipzig – Dortmund beim Heimsieg auseinander, mehr als bei jedem anderen Spiel. Am Ende (2:0) lag der Markt näher dran.",
+   "rechenweg": [
+    "Für jedes Spiel und jeden Ausgang: |Formel − Markt|",
+    "Größter Abstand: Leipzig – Dortmund, Heimsieg: 31 % − 51 %",
+    "Näher dran = höhere Wahrscheinlichkeit für den eingetretenen Ausgang (Heimsieg): Formel 31 %, Markt 51 %"
+   ],
+   "quelle": "data/nachberichte/2026-27/14.json → spiele[].formel.p, spiele[].markt.p",
+   "werte": {
+    "p_formel": 0.3123,
+    "p_markt": 0.5113,
+    "abstand": 0.19899999999999995
+   },
+   "auffaelligkeit": 0.68,
+   "auffaelligkeit_roh": 0.85,
+   "hinweis": "Stand schon in der Vorwoche zur Auswahl, zählt deshalb 80 %."
+  },
+  {
+   "typ": "remis_luecke",
+   "bezug": "seit Start",
+   "zahl": "0 von 63",
+   "satz": "so oft war ein Remis der wahrscheinlichste Ausgang der Formel. Tatsächlich endeten 14 Spiele unentschieden.",
+   "rechenweg": [
+    "Spiele mit Remis als höchster Formel-Wahrscheinlichkeit: 0",
+    "Tatsächliche Remis: 14 von 63 (22 %)",
+    "Mittlere Remis-Wahrscheinlichkeit der Formel: 26 %"
+   ],
+   "quelle": "data/nachberichte/2026-27/14.json → bilanz_seit_start + alle Nachberichte der Saison (formel.tipp, ergebnis)",
+   "werte": {
+    "getippt": 0,
+    "real": 14,
+    "n": 63,
+    "anteil_real": 0.2222222222222222,
+    "p_remis_mittel": 0.2577571428571429
+   },
+   "auffaelligkeit": 0.667,
+   "auffaelligkeit_roh": 0.667
+  },
+  {
+   "typ": "treffer_erwartet",
+   "bezug": "Spieltag",
+   "zahl": "6 statt 4,4",
+   "satz": "Treffer der Formel am 14. Spieltag. Nach ihren eigenen Wahrscheinlichkeiten waren 4,4 zu erwarten, sie traf also mehr als sie selbst dachte.",
+   "rechenweg": [
+    "Erwartete Treffer = Summe der höchsten Formel-Wahrscheinlichkeit je Spiel",
+    "= 0,77 + 0,59 + 0,48 + 0,49 + 0,44 + 0,40 + 0,40 + 0,42 + 0,40 = 4,40",
+    "Tatsächliche Treffer: 6 von 9"
+   ],
+   "quelle": "data/nachberichte/2026-27/14.json → spiele[].formel.p, spiele[].formel.treffer",
+   "werte": {
+    "treffer": 6,
+    "erwartet": 4.4,
+    "n": 9
+   },
+   "auffaelligkeit": 0.535,
+   "auffaelligkeit_roh": 0.535
+  }
+ ],
+ "empfehlung": "formel_markt",
+ "weitere": [
+  {
+   "typ": "rps_duell",
+   "zahl": "0,201 zu 0,189",
+   "auffaelligkeit": 0.36
+  },
+  {
+   "typ": "heimvorteil",
+   "zahl": "49 %",
+   "auffaelligkeit": 0.249
+  },
+  {
+   "typ": "tore",
+   "zahl": "32 statt 29,9",
+   "auffaelligkeit": 0.131
+  },
+  {
+   "typ": "daneben",
+   "zahl": "27 %",
+   "auffaelligkeit": 0.037
+  }
+ ],
+ "regeln": {
+  "rps_duell": "gleich auf drei Nachkommastellen = 0,8; sonst Abstand / 0,02 × 0,6 (höchstens 0,9)",
+  "remis_luecke": "(tatsächliche Remis − getippte Remis) / Spiele × 3 (höchstens 0,85)",
+  "daneben": "1 − 3,5 × Wahrscheinlichkeit des eingetretenen Ausgangs",
+  "tore": "|Tore − erwartete Tore| / 8 (höchstens 0,9)",
+  "treffer_erwartet": "|Treffer − erwartete Treffer| / 3 (höchstens 0,8)",
+  "formel_markt": "größter Abstand Formel–Markt / 0,2 (höchstens 0,85)",
+  "favoriten": "gestürzte Favoriten / Favoriten × 1,2 (ab 3 Favoriten)",
+  "heimvorteil": "|Heimsieg-Anteil − mittlere Heimsieg-Wahrscheinlichkeit| × 4 (höchstens 0,7)"
+ }
+}
