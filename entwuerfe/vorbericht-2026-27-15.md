@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=81b18ad1a4652f03 -->
+<!-- vorbericht-auto sha=9611d3c7a6b5edb6 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -16,8 +16,8 @@
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
 
 - **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 20 % · 20 % · 60 %
-- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
 - **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 57 % · 22 % · 21 %
+- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
 
