@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=9611d3c7a6b5edb6 -->
+<!-- vorbericht-auto sha=bf1c3568f9b7bd78 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -16,8 +16,8 @@
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
 
 - **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 20 % · 20 % · 60 %
-- **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 57 % · 22 % · 21 %
 - **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
+- **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 58 % · 22 % · 20 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
 
@@ -34,7 +34,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Dortmund Platz 3 (Form SNSSN) gegen Mainz Platz 12 (Form NSSNU)
 - **Erwartete Tore:** 2,2 : 1,0
 - **Formel:** 66 % · 22 % · 12 % → Heimsieg
-- **Markt:** 57 % · 22 % · 21 % → Heimsieg
+- **Markt:** 58 % · 22 % · 20 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Freitagsspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Voraussichtliche Aufstellung Dortmund:** [PRÜFEN: eigene Zusammenstellung aus mindestens zwei Quellen, verlinkt]
@@ -52,7 +52,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Köln Platz 11 (Form USNSU) gegen Freiburg Platz 2 (Form SUUSS)
 - **Erwartete Tore:** 1,5 : 1,5
 - **Formel:** 27 % · 28 % · 45 % → Auswärtssieg
-- **Markt:** 32 % · 27 % · 42 % → Auswärtssieg
+- **Markt:** 32 % · 26 % · 42 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Köln: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Freiburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -100,7 +100,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Stuttgart Platz 13 (Form UUNSN) gegen Augsburg Platz 6 (Form SSSNS)
 - **Erwartete Tore:** 2,2 : 1,4
 - **Formel:** 53 % · 26 % · 21 % → Heimsieg
-- **Markt:** 52 % · 21 % · 27 % → Heimsieg
+- **Markt:** 52 % · 21 % · 26 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Stuttgart: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Augsburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
