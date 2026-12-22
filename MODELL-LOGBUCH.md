@@ -3,6 +3,18 @@
 Hier steht jede Beobachtung und jede Änderung an der Formel – mit Datum, Grund und Wirkung.
 Regel: Nach einem einzelnen Spieltag wird nichts am Modell geändert. Erst mehrere Spieltage zeigen, ob etwas Zufall ist oder ein Muster.
 
+## 22. Dezember 2026 · Bilanz bis zur Winterpause: Der Markt liegt knapp vorn
+
+Nach 63 Spielen (Spieltag 8 bis 14) steht es beim RPS 0,201 für die Formel und 0,189 für den Markt. Beide lagen bei 35 Spielen richtig, die einfache Tabellen-Regel bei 36. Das Vergleichsmodell Dixon-Coles kommt auf 0,206.
+
+Bis Spieltag 11 lag die Formel vorn, an Spieltag 12 waren beide gleichauf, seither liegt der Markt vorn. In den letzten drei Spieltagen war der Abstand deutlich (0,225 gegen 0,193). Deshalb steht unser Wächter auf Gelb: beobachten, nichts ändern.
+
+**Was uns aufgefallen ist:** Gab die Formel einem Ausgang 60 bis 80 %, trat er in 79 % der Fälle ein, erwartet waren 68 %. Bei klaren Favoriten ist sie also eher zu vorsichtig. Das passt zu unserer Beobachtung vom 24. November, ist bei 14 Fällen aber noch kein Muster.
+
+**Unsere Entscheidung:** Die Formel geht unverändert in die Zeit nach der Winterpause. Nach 90 Spielen, voraussichtlich nach Spieltag 17, schauen wir erneut hin, vor allem auf die Favoriten.
+
+**Neu im Vorbericht:** Wir nennen, von wann die Marktwerte stammen. Sie ändern sich bis zum Anpfiff, abgerechnet wird mit dem letzten Stand davor.
+
 ## 24. November 2026 · Bleibt die Formel, oder übernimmt das Vergleichsmodell?
 
 Neben der Formel (ein sogenanntes Elo-Modell) rechnet von Anfang an ein zweites Modell mit: **Dixon-Coles**. Es schätzt, wie viele Tore beide Teams schießen, und leitet daraus die Wahrscheinlichkeiten ab. Nach drei Spieltagen mit echten Prognosen haben wir beide verglichen – und den Markt, also die Einschätzung der Buchmacher ohne deren Marge, gleich mit.

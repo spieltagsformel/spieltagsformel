@@ -5,6 +5,9 @@ Kontext), wird als [PRÜFEN: …] bzw. [AUS DER REDAKTION: …] markiert – nic
 """
 import hashlib
 from datetime import datetime
+from zoneinfo import ZoneInfo
+
+BERLIN = ZoneInfo("Europe/Berlin")
 
 ERG = ("heim", "remis", "gast")
 WORT = {"heim": "Heimsieg", "remis": "Remis", "gast": "Auswärtssieg"}
@@ -40,6 +43,26 @@ def _k(x):
 def _zeit(spiel):
     lokal = spiel.get("anstoss_lokal")
     return datetime.fromisoformat(lokal) if lokal else None
+
+
+def _zeitpunkt(t):
+    """„Donnerstag, 17. Dezember, 13:05 Uhr“ (deutsche Zeit)."""
+    t = t.astimezone(BERLIN)
+    return f"{TAG_LANG[t.weekday()]}, {t.day}. {MONAT[t.month - 1]}, {t:%H:%M} Uhr"
+
+
+def markt_stand(spiele):
+    """Satz zum Stand der Marktwerte (Entscheidung 22.12.2026). None, wenn kein Spiel Marktwerte mit Abrufzeit hat."""
+    zeiten = sorted(datetime.fromisoformat(s["markt"]["abruf"].replace("Z", "+00:00"))
+                    for s in spiele if s.get("markt") and s["markt"].get("abruf"))
+    if not zeiten:
+        return None
+    if (zeiten[-1] - zeiten[0]).total_seconds() <= 3600:
+        stand = f"Stand {_zeitpunkt(zeiten[-1])}"
+    else:
+        stand = f"Stand zwischen {_zeitpunkt(zeiten[0])} und {_zeitpunkt(zeiten[-1])}"
+    return (f"Marktwerte: {stand}. Sie können sich bis zum Anpfiff noch ändern. "
+            "Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.")
 
 
 def tv_hinweis(t):
@@ -159,7 +182,8 @@ def text(paket, kurz=lambda n: n):
         strittig = [s for s in strittig if abweichung(s) >= 0.05]
         teile += ["## Formel gegen Markt", ""]
         if strittig:
-            teile.append("Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):")
+            teile.append("Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). "
+                         "Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:")
             teile.append("")
             for s in strittig:
                 f, m = _p(s["modell"]), _p(s["markt"])
@@ -171,6 +195,9 @@ def text(paket, kurz=lambda n: n):
     # Spiele nach Tagen
     teile += ["## Alle Spiele", "",
               "Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.", ""]
+    stand = markt_stand(spiele)
+    if stand:
+        teile += [f"*{stand}*", ""]
     for tag, slots in gruppiert(spiele):
         teile += [f"### {tag}", ""]
         for uhr, liste in slots:
