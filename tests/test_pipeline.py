@@ -468,6 +468,19 @@ class Vorbericht(unittest.TestCase):
         self.assertIn("[PRÜFEN:", t)
         self.assertLess(t.index("Freitag, 6. November"), t.index("Samstag, 7. November"))
 
+    def test_markt_stand(self):
+        from pipeline import vorbericht
+        spiele = [{"markt": {"p_heim": 0.5, "p_remis": 0.3, "p_gast": 0.2, "abruf": "2026-12-17T12:05:00+00:00"}},
+                  {"markt": {"p_heim": 0.4, "p_remis": 0.3, "p_gast": 0.3, "abruf": "2026-12-17T12:20:00+00:00"}},
+                  {"markt": None}]
+        satz = vorbericht.markt_stand(spiele)
+        self.assertIn("Stand Donnerstag, 17. Dezember, 13:20 Uhr", satz)
+        self.assertIn("bis zum Anpfiff", satz)
+        spiele[1]["markt"]["abruf"] = "2026-12-19T10:00:00+00:00"
+        self.assertIn("zwischen Donnerstag, 17. Dezember, 13:05 Uhr und Samstag, 19. Dezember, 11:00 Uhr",
+                      vorbericht.markt_stand(spiele))
+        self.assertIsNone(vorbericht.markt_stand([{"markt": None}]))
+
     def test_bearbeitungsschutz(self):
         from pipeline import vorbericht
         roh = vorbericht.mit_marker("Hallo\n")
