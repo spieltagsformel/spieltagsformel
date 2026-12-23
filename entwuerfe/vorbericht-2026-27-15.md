@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=bf1c3568f9b7bd78 -->
+<!-- vorbericht-auto sha=f94afad48ff5b296 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -13,7 +13,7 @@
 
 ## Formel gegen Markt
 
-Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge):
+Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:
 
 - **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 20 % · 20 % · 60 %
 - **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
@@ -24,6 +24,8 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 ## Alle Spiele
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
+
+*Marktwerte: Stand Mittwoch, 23. Dezember, 13:27 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -88,7 +90,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Hoffenheim Platz 10 (Form NNUSS) gegen Elversberg Platz 7 (Form NNSSU)
 - **Erwartete Tore:** 2,3 : 1,5
 - **Formel:** 56 % · 26 % · 19 % → Heimsieg
-- **Markt:** 56 % · 21 % · 23 % → Heimsieg
+- **Markt:** 57 % · 21 % · 22 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Hoffenheim: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Elversberg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
