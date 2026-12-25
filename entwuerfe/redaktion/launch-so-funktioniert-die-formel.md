@@ -70,7 +70,7 @@ Ganz unvorbereitet sind wir nicht. Seit dem 8. Spieltag haben wir still mitgerec
 - **Mittwoch:** der Newsletter „Nachspielzeit“ mit Kontostand, Zahl der Woche und Logbuch ([kostenlos abonnieren](/newsletter))
 - **Jederzeit:** das [Modell-Logbuch](/modell/logbuch) mit jeder Beobachtung und jeder Änderung an der Formel
 
-[AUS DER REDAKTION: ein persönlicher Schlusssatz, zum Beispiel „Wir freuen uns auf die Rückrunde – und auf jede Fehlprognose, aus der wir etwas lernen.“]
+Wir freuen uns auf die Rückrunde und darauf zu sehen, wie gut unsere Formel wirklich ist – vor allem, wenn sie gegen euch tippt!
 
 ---
 

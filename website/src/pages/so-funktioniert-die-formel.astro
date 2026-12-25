@@ -1,0 +1,26 @@
+---
+import Basis from "../layouts/Basis.astro";
+import { compiledContent, frontmatter } from "../beitraege/so-funktioniert-die-formel.md";
+import { beitragSchema } from "../lib/seo.js";
+
+// Titel steht im Seitenkopf: die h1 der Markdown-Datei entfällt (nur eine h1 pro Seite).
+const text = (await compiledContent()).replace(/<h1[^>]*>[\s\S]*?<\/h1>/, "");
+const pfad = "/so-funktioniert-die-formel/";
+const schema = beitragSchema({
+  titel: frontmatter.titel,
+  beschreibung: frontmatter.beschreibung,
+  pfad,
+  veroeffentlicht: "2027-01-08",
+  brotkrumen: [{ name: "Das Modell", pfad: "/modell/" }, { name: frontmatter.titel, pfad }],
+});
+---
+<Basis titel={frontmatter.titel} beschreibung={frontmatter.beschreibung} schema={schema} art="kapitel"
+  kopf={{ vorzeile: "Das Modell", vorzeileLink: "/modell", titel: frontmatter.titel, text: "Wie unsere Prognosen entstehen, warum wir sie vor dem Anpfiff einfrieren und woran wir uns jede Woche messen lassen." }}>
+  <section class="kapitel">
+    <div class="weit">
+      <div class="spalte">
+        <article class="beitrag" set:html={text} />
+      </div>
+    </div>
+  </section>
+</Basis>

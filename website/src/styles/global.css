@@ -327,3 +327,12 @@ main.seite { padding: 3.5rem 0 4.5rem; }
   .band { grid-template-columns: 1fr; gap: 1.5rem; }
   .abstand-oben-gross { margin-top: 3.5rem !important; }
 }
+
+/* Beiträge (Markdown) – z. B. „So funktioniert die Formel“ */
+.beitrag { max-width: 42rem; }
+.beitrag h2 { font-size: 1.375rem; margin-top: 2.5rem; }
+.beitrag p, .beitrag li { line-height: 1.65; overflow-wrap: anywhere; }
+.beitrag ul { padding-left: 1.25rem; }
+.beitrag li + li { margin-top: 0.4rem; }
+.beitrag hr { border: 0; border-top: 1px solid var(--linie, rgba(127,127,127,0.3)); margin: 2.5rem 0 1rem; }
+.beitrag hr ~ p { font-size: 0.875rem; color: var(--text-leise); }
