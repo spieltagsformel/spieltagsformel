@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=01f919eac3838ab2 -->
+<!-- vorbericht-auto sha=78c0a207c5a1ad93 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -25,7 +25,7 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Freitag, 25. Dezember, 13:22 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Freitag, 25. Dezember, 15:50 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -102,7 +102,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Stuttgart Platz 13 (Form UUNSN) gegen Augsburg Platz 6 (Form SSSNS)
 - **Erwartete Tore:** 2,2 : 1,4
 - **Formel:** 53 % · 26 % · 21 % → Heimsieg
-- **Markt:** 52 % · 21 % · 27 % → Heimsieg
+- **Markt:** 51 % · 22 % · 27 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Stuttgart: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Augsburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -146,7 +146,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** HSV Platz 14 (Form NUSNU) gegen Leverkusen Platz 1 (Form SSSSS)
 - **Erwartete Tore:** 1,2 : 2,0
 - **Formel:** 15 % · 24 % · 61 % → Auswärtssieg
-- **Markt:** 16 % · 19 % · 64 % → Auswärtssieg
+- **Markt:** 16 % · 19 % · 65 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** HSV: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Leverkusen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
