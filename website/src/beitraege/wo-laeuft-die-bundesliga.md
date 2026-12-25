@@ -52,6 +52,8 @@ Die Jahresabos sind spürbar günstiger, binden dich aber für zwölf Monate. Be
 
 **Du willst nichts bezahlen.** Dann bleiben die wenigen Spiele bei Sat.1 und die Zusammenfassungen in der Sportschau. Das ist ehrlich gesagt nicht wenig, wenn dir die Tore reichen.
 
+**Zu den Anbietern:** [DAZN](https://www.dazn.com/de-DE/) · [WOW](https://www.wowtv.de/) · [Sky](https://www.sky.de/)
+
 ## Gut zu wissen
 
 - **WOW ist Sky ohne Receiver.** WOW zeigt dieselben Bundesliga-Spiele wie Sky, nur als Stream im Browser, in der App oder auf dem Smart-TV.
