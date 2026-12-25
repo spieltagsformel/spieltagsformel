@@ -180,8 +180,11 @@ def pruefe_datei(pfad, wurzel="."):
         braucht_hinweis = "100-euro" in os.path.basename(pfad)
     elif ist_social or m_nl:
         braucht_hinweis = bool(_EXPERIMENT_RE.search(inhalt))
-    elif ist_redaktion or _DATEI_RE.search(os.path.basename(pfad)):
+    elif _DATEI_RE.search(os.path.basename(pfad)) or re.search(r"(vor|nach)bericht", os.path.basename(pfad)):
         braucht_hinweis = True
+    elif ist_redaktion:
+        # Andere Redaktionstexte (Ratgeber, Launch-Beitrag): nur mit Bezug zum Experiment
+        braucht_hinweis = bool(_EXPERIMENT_RE.search(inhalt))
     if braucht_hinweis:
         fehlt = []
         if "18+" not in inhalt:
