@@ -3,6 +3,10 @@
 Hier steht jede Beobachtung und jede Änderung an der Formel – mit Datum, Grund und Wirkung.
 Regel: Nach einem einzelnen Spieltag wird nichts am Modell geändert. Erst mehrere Spieltage zeigen, ob etwas Zufall ist oder ein Muster.
 
+## 25. Dezember 2026 · Die Rechenregeln für das 100-€-Experiment stehen
+
+Bevor das erste Konto einen Cent bewegt, haben wir festgelegt, wie genau gerechnet wird: [EXPERIMENT.md](EXPERIMENT.md). Die drei Strategien der Formel und die zwei Vergleichskonten starten mit je 100 € am 15. Spieltag. Abgerechnet wird mit der durchschnittlichen Marktquote vor dem Anpfiff. Die Quoten selbst veröffentlichen wir nicht, öffentlich sind nur die Kontostände. An der Formel ändert sich nichts.
+
 ## 22. Dezember 2026 · Bilanz bis zur Winterpause: Der Markt liegt knapp vorn
 
 Nach 63 Spielen (Spieltag 8 bis 14) steht es beim RPS 0,201 für die Formel und 0,189 für den Markt. Beide lagen bei 35 Spielen richtig, die einfache Tabellen-Regel bei 36. Das Vergleichsmodell Dixon-Coles kommt auf 0,206.

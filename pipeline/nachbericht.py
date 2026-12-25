@@ -75,7 +75,7 @@ def _k(x, stellen=3):
     return f"{x:.{stellen}f}".replace(".", ",")
 
 
-def text(paket, zeilen, z, bilanz=None, kurz=lambda n: n):
+def text(paket, zeilen, z, bilanz=None, kurz=lambda n: n, konto=None):
     """Markdown-Entwurf. Platzhalter [AUS DER REDAKTION: …] füllt der Gründer."""
     saison = paket["saison"].replace("-", "/")
     t = paket["spieltag"]
@@ -149,8 +149,12 @@ def text(paket, zeilen, z, bilanz=None, kurz=lambda n: n):
                      + f", Tabellen-Regel {b['regel']['treffer']}.")
     teile += ["- [AUS DER REDAKTION: eine Auffälligkeit, die dir aufgefallen ist]", ""]
 
-    teile += ["## Kontostand: 100-€-Experiment", "",
-              "Das rechnerische Experiment startet mit dem ersten Spieltag nach der Winterpause. Bis dahin üben wir die Abrechnung ohne Kontostand.",
+    if konto:
+        from .experiment import textblock
+        stand = textblock(konto)
+    else:
+        stand = "Das rechnerische Experiment startet mit dem ersten Spieltag nach der Winterpause. Bis dahin üben wir die Abrechnung ohne Kontostand."
+    teile += ["## Kontostand: 100-€-Experiment", "", stand,
               "", "*Rechnerisches Experiment ohne echtes Geld · 18+ · Glücksspiel kann süchtig machen · Hilfe: check-dein-spiel.de*", "",
               "---", "", "Quellen: OpenLigaDB (ODbL), " + ("The Odds API (margenbereinigte Durchschnittsquoten), " if mit_markt else "") + "eigene Berechnung. "
               + f"Die Prognosen wurden vor Anpfiff eingefroren (Datenpaket {paket['saison']}/{t:02d} im Repository). Keine Wettempfehlung."]

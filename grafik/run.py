@@ -57,7 +57,7 @@ def main(argv=None):
         d = reel.inhalt(bericht, konto)
         name = f"{AUSGABE}/reel-spieltag-{args.spieltag:02d}"
         print(reel.vorschau(d, name + "-vorschau.png") if args.vorschau else reel.rendern(d, name + ".mp4"))
-        print(texte.als_datei(texte.reel(bericht), name + "-texte.md"))
+        print(texte.als_datei(texte.reel(bericht, konto), name + "-texte.md"))
     elif args.art == "zahl":
         from . import zahl
         zdw = json.load(open(f"data/zahl-der-woche/{args.saison}/{args.spieltag:02d}.json", encoding="utf-8"))

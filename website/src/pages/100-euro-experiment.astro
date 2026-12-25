@@ -1,6 +1,10 @@
 ---
 import Basis from "../layouts/Basis.astro";
 import NewsletterBand from "../components/NewsletterBand.astro";
+import { experimentStand, euro, prozent } from "../lib/experiment.js";
+
+const stand = experimentStand();
+const konto = (kurz) => stand?.konten?.[kurz];
 
 const strategien = [
   { kurz: "A", name: "Favoritenfan", klasse: "a", regel: "10 € fest auf den Favoriten der Formel, bei jedem Spiel." },
@@ -27,8 +31,8 @@ const strategien = [
             <p>{s.regel}</p>
             <div class="konto-stand">
               <span class="leise klein">Kontostand</span>
-              <span class="zahl konto-zahl">100,00 €</span>
-              <span class="leise klein">Start nach der Winterpause</span>
+              <span class="zahl konto-zahl">{konto(s.kurz) ? euro(konto(s.kurz).nachher) : "100,00 €"}</span>
+              <span class="leise klein">{konto(s.kurz) ? `nach dem ${stand.spieltag}. Spieltag` : "Start nach der Winterpause"}</span>
             </div>
           </article>
         ))}
@@ -50,14 +54,37 @@ const strategien = [
           <p>Setzt auf die Mehrheit unserer Abstimmung vor dem Spieltag. Spiele mit weniger als 10 Stimmen werden nicht gewertet.</p>
         </article>
       </div>
-      <p class="kapitel-text">Fällt ein Konto unter 10 €, ist es pleite und setzt nicht mehr. Den Spieltag halten wir fest. <a href="https://github.com/spieltagsformel/spieltagsformel/blob/main/VERGLEICHSMASSSTAEBE.md">Alle Regeln</a></p>
+      <p class="kapitel-text">Fällt ein Konto unter 10 €, ist es pleite und setzt nicht mehr. Den Spieltag halten wir fest. <a href="https://github.com/spieltagsformel/spieltagsformel/blob/main/EXPERIMENT.md">Alle Rechenregeln</a> · <a href="https://github.com/spieltagsformel/spieltagsformel/blob/main/VERGLEICHSMASSSTAEBE.md">Vergleichsmaßstäbe</a></p>
     </div>
   </section>
 
   <section class="kapitel" aria-labelledby="kontostand">
     <div class="weit">
       <h2 id="kontostand" class="kapitel-titel">Kontostand.</h2>
-      <p class="kapitel-text">Das Experiment startet mit dem ersten Spieltag nach der Winterpause. Ab dann steht hier jede Woche der Verlauf aller fünf Konten, mit Rendite und größtem Rückgang.</p>
+      {stand ? (
+        <>
+          <p class="kapitel-text">Stand nach dem {stand.spieltag}. Spieltag. Jedes Konto ist mit {euro(stand.startkapital)} gestartet.</p>
+          <div class="tabelle-rahmen">
+            <table class="bilanz">
+              <thead><tr><th>Konto</th><th>Kontostand</th><th>Rendite</th><th>Rendite je Einsatz</th><th>Größter Rückgang</th></tr></thead>
+              <tbody>
+                {Object.entries(stand.konten).map(([kurz, k]) => (
+                  <tr>
+                    <td>{kurz} · {k.name}{k.pleite_spieltag ? ` (pleite seit Spieltag ${k.pleite_spieltag})` : ""}</td>
+                    <td>{euro(k.nachher)}</td>
+                    <td>{prozent(k.rendite)}</td>
+                    <td>{prozent(k.roi)}</td>
+                    <td>{prozent(k.max_rueckgang ? -k.max_rueckgang : 0)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="klein leise abstand-oben">Rendite: Kontostand im Vergleich zu den 100 € Start. Rendite je Einsatz: Gewinn oder Verlust geteilt durch alle Einsätze. Größter Rückgang: tiefster Fall vom bisherigen Höchststand.</p>
+        </>
+      ) : (
+        <p class="kapitel-text">Das Experiment startet mit dem ersten Spieltag nach der Winterpause. Ab dann steht hier jede Woche der Verlauf aller fünf Konten, mit Rendite und größtem Rückgang.</p>
+      )}
       <p class="klein leise abstand-oben">Rechnerisches Experiment ohne echtes Geld. 18+ · Glücksspiel kann süchtig machen. Hilfe: <a href="https://www.check-dein-spiel.de">check-dein-spiel.de</a></p>
     </div>
   </section>
