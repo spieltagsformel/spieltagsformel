@@ -62,6 +62,14 @@ class TestTexte(unittest.TestCase):
             for kanal, s in t.items():
                 self.assertIsNone(VERBOTEN.search(s.replace("Wettempfehlung", "")), f"{name}/{kanal}: {s}")
 
+    def test_reel_mit_kontostand_hat_pflichthinweis(self):
+        konto = {"strategien": [["A · Favoritenfan", "112,60 €"], ["B · Der Vorsichtige", "106,30 €"], ["C · Value-Jäger", "87,89 €"]]}
+        t = texte.reel(lade(BERICHT), konto)
+        self.assertIn("18+ · Glücksspiel kann süchtig machen", t["instagram"])
+        self.assertIn("112,60 €", t["instagram"])
+        self.assertIn("18+", t["x"])
+        self.assertLessEqual(texte.x_laenge(t["x"]), 280)
+
     def test_link_und_einordnung(self):
         for name, t in self.alle().items():
             self.assertIn("spieltagsformel.de", t["x"], name)

@@ -60,6 +60,7 @@ jobs:
       - name: Quoten eintragen (falls ODDS_API_KEY gesetzt)
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          EXPERIMENT_SCHLUESSEL: ${{ secrets.EXPERIMENT_SCHLUESSEL }}
         run: python -m pipeline.run quoten --saison "$SAISON" --spieltag auto
       - name: Grafiken erzeugen
         run: |
@@ -67,6 +68,10 @@ jobs:
           python -m grafik.run staerke --saison "$SAISON"
       - name: Vorbericht-Entwurf für den nächsten Spieltag
         run: python -m pipeline.run vorbericht --saison "$SAISON" --spieltag auto
+      - name: 100-€-Experiment abrechnen (rein rechnerisch, nur wenn EXPERIMENT_SCHLUESSEL gesetzt)
+        env:
+          EXPERIMENT_SCHLUESSEL: ${{ secrets.EXPERIMENT_SCHLUESSEL }}
+        run: python -m pipeline.run experiment --saison "$SAISON"
       - name: Nachbericht für den letzten beendeten Spieltag
         run: python -m pipeline.run nachbericht --saison "$SAISON" --spieltag letzter
       - name: Modell-Wächter (Bilanz, Kalibrierung, Warnungen)
@@ -76,7 +81,7 @@ jobs:
           git config user.name "spieltagsformel-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Nur Ordner hinzufügen, die es gibt (Nachbericht-Entwürfe entstehen erst nach dem ersten beendeten Spieltag)
-          for ordner in data/clean data/spieltage data/nachberichte data/zahl-der-woche data/waechter entwuerfe grafik/ausgabe; do
+          for ordner in data/clean data/spieltage data/nachberichte data/zahl-der-woche data/waechter data/experiment entwuerfe grafik/ausgabe; do
             if [ -e "$ordner" ]; then git add "$ordner"; fi
           done
           git diff --cached --quiet && echo "Keine Änderungen" && exit 0

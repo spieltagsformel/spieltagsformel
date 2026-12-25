@@ -3,3 +3,4 @@ scipy>=1.11
 matplotlib>=3.8
 markdown>=3.7
 cairocffi>=1.6   # Reel „Der Spieltag in Zahlen“ (braucht zusätzlich ffmpeg)
+cryptography>=42   # verschlüsselte Quoten fürs 100-€-Experiment (pipeline/tresor.py)

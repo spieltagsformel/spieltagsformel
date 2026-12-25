@@ -155,10 +155,63 @@ def cmd_quoten(args):
         json.dump(ereignisse, f)  # Rohdaten nur lokal (data/raw ist von Git ausgeschlossen)
     with open(pfad, encoding="utf-8") as f:
         daten = json.load(f)
-    treffer = quoten.ergaenze_paket(daten, ereignisse, jetzt)
+    sammler = {}
+    treffer = quoten.ergaenze_paket(daten, ereignisse, jetzt, sammler)
     with open(pfad, "w", encoding="utf-8") as f:
         json.dump(daten, f, ensure_ascii=False, indent=1)
     print(f"Quoten für {treffer} von {len(daten['spiele'])} Spielen eingetragen. Verbleibende Credits: {rest}")
+    # Durchschnittsquoten fürs 100-€-Experiment nur verschlüsselt ablegen (Schlüssel: GitHub-Secret)
+    from . import tresor
+    if tresor.verfuegbar():
+        datei = tresor.pfad(saison_txt, spieltag)
+        alt = tresor.lesen(datei)
+        alt.update(sammler)
+        tresor.schreiben(datei, alt)
+        print(f"Experiment: Quoten für {len(sammler)} Spiele verschlüsselt abgelegt ({datei}).")
+    else:
+        print("Hinweis: EXPERIMENT_SCHLUESSEL nicht gesetzt, Quoten fürs 100-€-Experiment nicht abgelegt.")
+
+
+def cmd_experiment(args):
+    """Rechnet das 100-€-Experiment für alle beendeten, noch nicht abgerechneten Spieltage ab."""
+    from datetime import datetime, timezone
+    from . import experiment, nachbericht, tresor
+    saison_txt = f"{args.saison}-{str(args.saison + 1)[-2:]}"
+    start = experiment.START.get(saison_txt)
+    if start is None:
+        print(f"Kein 100-€-Experiment für {saison_txt}.")
+        return
+    if not tresor.verfuegbar():
+        print("Hinweis: EXPERIMENT_SCHLUESSEL nicht gesetzt, Experiment nicht abgerechnet.")
+        return
+    spiele = speicher.lese_csv(f"{CLEAN}/spiele_{args.saison}.csv")
+    ordner = f"data/experiment/{saison_txt}"
+    os.makedirs(ordner, exist_ok=True)
+    tag_max = max((s["spieltag"] for s in spiele), default=0)
+    vorige = None
+    for tag in range(start, tag_max + 1):
+        ziel = f"{ordner}/{tag:02d}.json"
+        if os.path.exists(ziel):  # nie neu berechnen
+            with open(ziel, encoding="utf-8") as f:
+                vorige = json.load(f)
+            continue
+        sp = [s for s in spiele if s["spieltag"] == tag]
+        paket_pfad = f"{SPIELTAGE}/{saison_txt}/{tag:02d}.json"
+        if not sp or not all(s["beendet"] for s in sp) or not os.path.exists(paket_pfad):
+            break
+        with open(paket_pfad, encoding="utf-8") as f:
+            paket_daten = json.load(f)
+        q = tresor.lesen(tresor.pfad(saison_txt, tag))
+        if not q:
+            print(f"Spieltag {tag}: keine abgelegten Quoten – Abrechnung abgebrochen. Bitte prüfen.")
+            break
+        ergebnisse = {s["id"]: nachbericht.ergebnis(s) for s in sp}
+        jetzt = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        d = experiment.spieltag_datei(saison_txt, tag, paket_daten, q, ergebnisse, vorige, jetzt)
+        with open(ziel, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=1)
+        print(f"Experiment Spieltag {tag} abgerechnet: " + ", ".join(f"{k} {v['nachher']:.2f}" for k, v in d["konten"].items()))
+        vorige = d
 
 
 def cmd_nachbericht(args):
@@ -208,7 +261,12 @@ def cmd_nachbericht(args):
         print(f"Entwurf existiert schon ({pfad}), nicht überschrieben. Mit --neu neu erzeugen.")
     else:
         with open(pfad, "w", encoding="utf-8") as f:
-            f.write(nachbericht.text(daten, zeilen, zusammen, gesamt, kurz))
+            konto_pfad = f"data/experiment/{saison_txt}/{tag:02d}.json"
+            konto = None
+            if os.path.exists(konto_pfad):
+                with open(konto_pfad, encoding="utf-8") as kf:
+                    konto = json.load(kf)
+            f.write(nachbericht.text(daten, zeilen, zusammen, gesamt, kurz, konto))
         print(f"Entwurf geschrieben: {pfad}")
     from datetime import datetime, timezone
     from . import zahl_der_woche
@@ -332,6 +390,9 @@ def main(argv=None):
     v.add_argument("--spieltag", default="auto", help="Zahl oder 'auto'")
     v.add_argument("--neu", action="store_true", help="auch bearbeitete oder begonnene Entwürfe überschreiben")
     v.set_defaults(func=cmd_vorbericht)
+    ex = sub.add_parser("experiment", help="100-€-Experiment abrechnen (braucht EXPERIMENT_SCHLUESSEL)")
+    ex.add_argument("--saison", type=int, required=True)
+    ex.set_defaults(func=cmd_experiment)
     w = sub.add_parser("waechter", help="Modell-Wächter: Bilanz, Kalibrierung, Warnungen")
     w.add_argument("--saison", type=int, required=True)
     w.set_defaults(func=cmd_waechter)

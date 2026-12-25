@@ -102,8 +102,10 @@ def markt(ereignis):
             "buchmacher": n, "quote_mittel": q}
 
 
-def ergaenze_paket(paket, ereignisse, abruf_zeit):
-    """Schreibt die Marktwahrscheinlichkeiten ins Datenpaket (ohne Rohquoten). Gibt Anzahl zugeordneter Spiele zurück."""
+def ergaenze_paket(paket, ereignisse, abruf_zeit, quoten_sammler=None):
+    """Schreibt die Marktwahrscheinlichkeiten ins Datenpaket (ohne Rohquoten). Gibt Anzahl zugeordneter Spiele zurück.
+    quoten_sammler (dict): bekommt für jedes aufgefrischte Spiel die Durchschnittsquoten – nur für die
+    verschlüsselte Ablage des 100-€-Experiments (pipeline/tresor.py), nie fürs Datenpaket."""
     zuordnung = zuordnen(ereignisse, paket["spiele"])
     treffer = 0
     for s in paket["spiele"]:
@@ -117,6 +119,8 @@ def ergaenze_paket(paket, ereignisse, abruf_zeit):
         if mk:
             s["markt"] = {"p_heim": round(mk["p_heim"], 4), "p_remis": round(mk["p_remis"], 4),
                           "p_gast": round(mk["p_gast"], 4), "buchmacher": mk["buchmacher"], "abruf": abruf_zeit}
+            if quoten_sammler is not None:
+                quoten_sammler[str(s["id"])] = {k: round(v, 3) for k, v in mk["quote_mittel"].items()} | {"abruf": abruf_zeit}
             treffer += 1
     quelle = {"name": "The Odds API (margenbereinigte Durchschnittsquoten)", "url": "https://the-odds-api.com"}
     if treffer and quelle not in paket["quellen"]:

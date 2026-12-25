@@ -33,7 +33,10 @@ def vorbericht(paket):
     return {"instagram": ig, "x": x}
 
 
-def reel(bericht):
+PFLICHT = "Rechnerisches Experiment, kein echtes Geld · 18+ · Glücksspiel kann süchtig machen · check-dein-spiel.de"
+
+
+def reel(bericht, konto=None):
     z = bericht["zusammenfassung"]
     f, m = z["formel"], z.get("markt")
     tag = bericht["spieltag"]
@@ -44,12 +47,17 @@ def reel(bericht):
     if d and d.get("formel") and not d["formel"]["treffer"]:
         daneben = (f"Am weitesten daneben: {kurz(d['heim'])} – {kurz(d['gast'])} ({d['tore']}). "
                    f"{WORT[d['ergebnis']]} hatte die Formel nur bei {_pz(d['formel']['p_ergebnis'])}.")
-    ig = (f"{kopf}{markt}\n\n" + (f"{daneben}\n\n" if daneben else "") +
+    stand = ""
+    if konto:
+        stand = ("Kontostand im 100-€-Experiment: " + ", ".join(f"{n} {w}" for n, w in konto["strategien"]) + ".\n\n")
+    ig = (f"{kopf}{markt}\n\n" + (f"{daneben}\n\n" if daneben else "") + stand +
           "Richtig heißt: Der wahrscheinlichste Ausgang der Formel ist eingetreten. "
-          "Die ganze Abrechnung mit allen Zahlen: Link im Profil.\n\n" + TAGS)
-    x = f"{kopf}{markt}\n\n" + (f"{daneben}\n\n" if daneben else "") + f"Ganze Abrechnung: {URL}"
+          "Die ganze Abrechnung mit allen Zahlen: Link im Profil.\n\n" + (f"{PFLICHT}\n\n" if konto else "") + TAGS)
+    schluss = (f"Ganze Abrechnung: {URL}" + ("\n\nIm Video auch der Kontostand unseres Rechenexperiments (kein echtes Geld, 18+)."
+                                             if konto else ""))
+    x = f"{kopf}{markt}\n\n" + (f"{daneben}\n\n" if daneben else "") + schluss
     if x_laenge(x) > X_GRENZE:
-        x = f"{kopf}{markt}\n\nGanze Abrechnung: {URL}"
+        x = f"{kopf}{markt}\n\n{schluss}"
     return {"instagram": ig, "x": x}
 
 
