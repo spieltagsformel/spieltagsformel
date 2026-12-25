@@ -1,0 +1,27 @@
+---
+import Basis from "../layouts/Basis.astro";
+import { compiledContent, frontmatter } from "../beitraege/wo-laeuft-die-bundesliga.md";
+import { beitragSchema } from "../lib/seo.js";
+
+// Titel steht im Seitenkopf: die h1 der Markdown-Datei entfällt (nur eine h1 pro Seite).
+const text = (await compiledContent()).replace(/<h1[^>]*>[\s\S]*?<\/h1>/, "");
+const pfad = "/wo-laeuft-die-bundesliga/";
+const schema = beitragSchema({
+  titel: frontmatter.titel,
+  beschreibung: frontmatter.beschreibung,
+  pfad,
+  veroeffentlicht: "2026-12-25",
+  geaendert: frontmatter.stand,
+  brotkrumen: [{ name: frontmatter.titel, pfad }],
+});
+---
+<Basis titel={frontmatter.titel} beschreibung={frontmatter.beschreibung} schema={schema} art="kapitel"
+  kopf={{ vorzeile: "Ratgeber", titel: "Bundesliga live sehen 2026/27", text: "Wer welche Spiele zeigt, was die Abos kosten und welches zu dir passt." }}>
+  <section class="kapitel">
+    <div class="weit">
+      <div class="spalte">
+        <article class="beitrag" set:html={text} />
+      </div>
+    </div>
+  </section>
+</Basis>

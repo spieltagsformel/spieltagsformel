@@ -107,3 +107,19 @@ class TestNewsletterUndExport(unittest.TestCase):
         n = test_nutzlast()
         self.assertIsNone(n["send_at"])
         self.assertFalse(n["public"])
+
+
+class TestRatgeberOhneExperiment(unittest.TestCase):
+    def test_ratgeber_braucht_keinen_hinweis(self):
+        import tempfile, os
+        from pipeline import qualitaet
+        with tempfile.TemporaryDirectory() as w:
+            d = os.path.join(w, "entwuerfe", "redaktion")
+            os.makedirs(d)
+            p = os.path.join(d, "ratgeber-test.md")
+            with open(p, "w", encoding="utf-8") as f:
+                f.write("# Ratgeber\n\nWOW kostet 29,99 € im Monat.\n")
+            self.assertFalse([b for b in qualitaet.pruefe_datei(p) if "Pflichthinweis" in b.text])
+            with open(p, "a", encoding="utf-8") as f:
+                f.write("\nDazu läuft das 100-€-Experiment.\n")
+            self.assertTrue([b for b in qualitaet.pruefe_datei(p) if "Pflichthinweis" in b.text])
