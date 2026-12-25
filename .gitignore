@@ -16,3 +16,8 @@ data/raw/*
 # System
 .DS_Store
 Thumbs.db
+
+# Videos werden bei Bedarf neu erzeugt (Drive/Buffer), nicht eingecheckt
+grafik/ausgabe/*.mp4
+grafik/ausgabe/*-vorschau.png
+grafik/ausgabe/*-texte.md

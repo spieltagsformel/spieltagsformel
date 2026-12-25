@@ -3,13 +3,18 @@
     python -m grafik.run spieltag --paket data/spieltage/2026-27/08.json
     python -m grafik.run staerke --saison 2026
     python -m grafik.run kontostand-beispiel      (nur zum Testen, Beispieldaten)
+    python -m grafik.run reel --spieltag 14 [--vorschau]   (Reel „Der Spieltag in Zahlen“, Mo)
+    python -m grafik.run zahl --spieltag 14 [--typ remis_luecke]   (Zahl der Woche, Mi)
+
+Zu jedem Social-Post schreibt der Befehl die Begleittexte für Instagram und X
+nach grafik/ausgabe/<name>-texte.md.
 """
 import argparse
 import glob
 import json
 import os
 
-from . import kontostand, spieltag, staerke
+from . import kontostand, spieltag, staerke, texte
 
 AUSGABE = "grafik/ausgabe"
 
@@ -27,6 +32,14 @@ def main(argv=None):
     b = sub.add_parser("staerke")
     b.add_argument("--saison", type=int, required=True)
     sub.add_parser("kontostand-beispiel")
+    r = sub.add_parser("reel")
+    r.add_argument("--spieltag", type=int, required=True)
+    r.add_argument("--saison", default="2026-27")
+    r.add_argument("--vorschau", action="store_true")
+    z = sub.add_parser("zahl")
+    z.add_argument("--spieltag", type=int, required=True)
+    z.add_argument("--saison", default="2026-27")
+    z.add_argument("--typ", default=None, help="Kandidat statt der Empfehlung")
     args = p.parse_args(argv)
 
     if args.art == "spieltag":
@@ -34,6 +47,23 @@ def main(argv=None):
         paket = json.load(open(pfad, encoding="utf-8"))
         for f in ("4x5", "9x16"):
             print(spieltag.zeichne(paket, f, f"{AUSGABE}/spieltag-{paket['spieltag']:02d}-{f}.png"))
+        print(texte.als_datei(texte.vorbericht(paket), f"{AUSGABE}/spieltag-{paket['spieltag']:02d}-texte.md"))
+    elif args.art == "reel":
+        from . import reel
+        bericht = json.load(open(f"data/nachberichte/{args.saison}/{args.spieltag:02d}.json", encoding="utf-8"))
+        konto_pfad = f"data/experiment/{args.saison}/{args.spieltag:02d}.json"
+        konto = json.load(open(konto_pfad, encoding="utf-8")).get("reel") if os.path.exists(konto_pfad) else None
+        reel.schriften_einrichten()
+        d = reel.inhalt(bericht, konto)
+        name = f"{AUSGABE}/reel-spieltag-{args.spieltag:02d}"
+        print(reel.vorschau(d, name + "-vorschau.png") if args.vorschau else reel.rendern(d, name + ".mp4"))
+        print(texte.als_datei(texte.reel(bericht), name + "-texte.md"))
+    elif args.art == "zahl":
+        from . import zahl
+        zdw = json.load(open(f"data/zahl-der-woche/{args.saison}/{args.spieltag:02d}.json", encoding="utf-8"))
+        name = f"{AUSGABE}/zahl-der-woche-{args.spieltag:02d}"
+        print(zahl.zeichne(zdw, args.typ, "4x5", name + "-4x5.png"))
+        print(texte.als_datei(texte.zahl(zdw, zahl.kandidat(zdw, args.typ)), name + "-texte.md"))
     elif args.art == "staerke":
         from pipeline.run import lade_parameter, lade_saisons
         from pipeline.paket import naechster_spieltag
