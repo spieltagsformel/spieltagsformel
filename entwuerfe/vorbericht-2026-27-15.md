@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=53be808d478d417d -->
+<!-- vorbericht-auto sha=01f919eac3838ab2 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -15,7 +15,7 @@
 
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:
 
-- **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 20 % · 20 % · 61 %
+- **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 19 % · 19 % · 62 %
 - **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
 - **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 58 % · 22 % · 20 %
 
@@ -25,7 +25,7 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Donnerstag, 24. Dezember, 13:35 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Freitag, 25. Dezember, 13:22 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -78,7 +78,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Paderborn Platz 15 (Form NSNNN) gegen Leipzig Platz 5 (Form SUNNS)
 - **Erwartete Tore:** 1,5 : 1,9
 - **Formel:** 22 % · 27 % · 51 % → Auswärtssieg
-- **Markt:** 20 % · 20 % · 61 % → Auswärtssieg
+- **Markt:** 19 % · 19 % · 62 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Paderborn: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Leipzig: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -146,7 +146,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** HSV Platz 14 (Form NUSNU) gegen Leverkusen Platz 1 (Form SSSSS)
 - **Erwartete Tore:** 1,2 : 2,0
 - **Formel:** 15 % · 24 % · 61 % → Auswärtssieg
-- **Markt:** 17 % · 19 % · 64 % → Auswärtssieg
+- **Markt:** 16 % · 19 % · 64 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** HSV: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Leverkusen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
