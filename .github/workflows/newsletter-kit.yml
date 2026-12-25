@@ -26,7 +26,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Qualitätsprüfung der Ausgabe
         if: inputs.datei != ''
-        run: python -m pipeline.qualitaet "${{ inputs.datei }}"
+        env:
+          DATEI: ${{ inputs.datei }}
+        run: python -m pipeline.qualitaet "$DATEI"
       - name: Entwurf in Kit anlegen
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
