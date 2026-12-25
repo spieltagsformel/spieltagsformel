@@ -2,7 +2,7 @@
 
 ## Zum Prüfen
 
-- **Entscheidung nötig:** Der erste öffentliche Beitrag ist der Vorbericht am **Donnerstag, 7. Januar**, einen Tag vor dem ersten Spiel. Vorschlag: Wir legen den Launch-Schalter für Suchmaschinen schon am 7.1. morgens um statt am 8.1., damit der Vorbericht von Anfang an gefunden wird.
+- **Entschieden (25.12.):** Der Launch-Schalter für Suchmaschinen wird schon am Do 7.1. morgens umgelegt (PR #39), damit der erste öffentliche Vorbericht von Anfang an gefunden wird. Kampagne vom Gründer freigegeben, dazu ein Reel.
 - **Voraussetzung:** Buffer ist eingerichtet (SF-61, bis 3.1.). Sonst postest du die drei Teaser von Hand, die Texte bleiben gleich.
 - **Grafiken:** Für jeden Post steht unten ein Briefing für Canva. Wenn du willst, lege ich die Grafiken direkt in Canva an.
 - **Zahlen:** Die Bilanz in Teaser 3 stammt aus dem Modell-Logbuch vom 22.12. (Spieltag 8 bis 14). HSV – Bayern stammt aus dem Datenpaket von Spieltag 11.
@@ -15,7 +15,8 @@
 | So 3.1., 18:00 | Teaser 1 „Bald: eine Formel, die sich öffentlich irrt.“ | Instagram, X | Buffer, nach deinem „passt“ |
 | Di 5.1., 18:00 | Teaser 2 „75 % für Bayern. Ergebnis: 0:0.“ | Instagram, X | Buffer |
 | Mi 6.1., 18:00 | Teaser 3 „Wir haben still geübt.“ mit Link zum Launch-Beitrag | Instagram, X | Buffer |
-| Do 7.1., morgens | Launch-Schalter umlegen, Sitemap einreichen | Website, Search Console | Claude (PR) und du |
+| Do 7.1., morgens | Launch-Schalter umlegen (PR #39 mergen), Sitemap einreichen | Website, Search Console | du |
+| Do 7.1., 12:00 | Reel „Es geht los“ (21 Sekunden) | Instagram, X | Buffer |
 | Do 7.1., ab 14 Uhr | Erster öffentlicher Vorbericht, „Die Formel sagt …“-Posts, erste Community-Abstimmung (SF-46) | Website, Instagram, X | Autopilot, dann du |
 | Fr 8.1., 12:00 | Launch-Post „Es geht los“, auf X anheften | Instagram, X | Buffer |
 | Fr 8.1., 20:30 | Erstes Spiel nach der Pause, kostenlos bei Sat.1 | – | – |
@@ -103,6 +104,34 @@ Link im Profil.
 **Grafik-Briefing:** Fläche Papier, groß „Wir haben still geübt.“, darunter „63 Spiele · Markt knapp vorn“, klein „Ab 8. Januar öffentlich · spieltagsformel.de“, Logo dunkel unten rechts.
 
 **CTA:** Launch-Beitrag lesen. **Kennzeichnung nötig:** nein.
+
+## Reel „Es geht los“ (Do 7.1., 12:00)
+
+Kanal: Instagram (Reel) + X (Video) | Datei: `spieltagsformel-launch-reel.mp4` (1080 × 1920, 21,5 s, ohne Ton) in Drive „Spieltagsformel/Redaktion“
+
+**Ablauf:** „Es geht los.“ → HSV – Bayern (11. Spieltag): Formel 7 % · 18 % · 75 % → „Ergebnis: 0:0. Die Formel lag daneben.“ → „Wir rechnen öffentlich ab. Jede Woche.“ (Do Vorbericht, Mo Nachbericht, Mi Newsletter) → „Ab 8. Januar. spieltagsformel.de“.
+
+**Ton:** Das Video hat keinen Ton. Musik am besten in der Instagram-App aus der Bibliothek wählen (lizenziert für Reels). Keine Musik aus anderen Quellen unterlegen.
+
+**Instagram-Bildunterschrift:**
+
+75 % für Bayern. Ergebnis: 0:0.
+
+Genau solche Irrtümer zeigen wir ab jetzt jede Woche öffentlich. Donnerstags die Wahrscheinlichkeiten für alle Spiele, montags die ehrliche Abrechnung. Morgen geht es los.
+
+Link im Profil.
+
+#Bundesliga #Fußball #Statistik #Datenanalyse #Spieltagsformel
+
+**X-Post:**
+
+75 % für Bayern. Ergebnis: 0:0.
+
+Ab morgen zeigen wir jede Prognose vor dem Anpfiff und jede Abrechnung danach. Auch die Irrtümer.
+
+spieltagsformel.de
+
+**CTA:** Profil folgen, Vorbericht lesen. **Kennzeichnung nötig:** nein.
 
 ## Launch-Post „Es geht los“ (Fr 8.1., 12:00, auf X anheften)
 
