@@ -29,7 +29,7 @@ import Basis from "../layouts/Basis.astro";
 
   <p class="klein leise">Alternativ per E-Mail: <a href="mailto:spieltagsformel@gmail.com">spieltagsformel@gmail.com</a></p>
 
-  <script is:inline>
+  <script>
     document.getElementById("t").value = String(Date.now());
     const f = new URLSearchParams(location.search).get("fehler");
     if (f) {

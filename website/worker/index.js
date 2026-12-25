@@ -17,7 +17,16 @@ function weiter(url, pfad) {
 
 function seitePfad(wert) {
   if (typeof wert !== "string" || !wert.startsWith("/")) return null;
-  return wert.split("?")[0].split("#")[0].slice(0, 200) || "/";
+  const pfad = wert.split("?")[0].split("#")[0].slice(0, 200) || "/";
+  // Nur übliche Pfad-Zeichen, damit niemand beliebigen Text in die Statistik schreibt
+  return /^\/[A-Za-z0-9._~%\/-]*$/.test(pfad) ? pfad : null;
+}
+
+// Nur Anfragen von der eigenen Website annehmen. Browser senden bei POST immer den
+// Origin-Header mit; fremde Websites können so nicht in unserem Namen zählen oder Mails auslösen.
+function eigeneHerkunft(request, url) {
+  const origin = request.headers.get("Origin");
+  return origin === null || origin === url.origin;
 }
 
 function nurDomain(wert, eigene) {
@@ -135,6 +144,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname.startsWith("/api/")) {
       if (request.method !== "POST") return new Response("Methode nicht erlaubt", { status: 405 });
+      if (!eigeneHerkunft(request, url)) return new Response(null, { status: 403 });
       try {
         if (url.pathname === "/api/kontakt") return await kontakt(request, env);
         if (url.pathname === "/api/aufruf") return await aufruf(request, env);

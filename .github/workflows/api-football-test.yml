@@ -23,7 +23,8 @@ jobs:
       - name: Zugang prüfen
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
-        run: python -m pipeline.run apifootball-test --saison "${{ github.event.inputs.saison }}" > "$RUNNER_TEMP/api_football.json"
+          SAISON: ${{ github.event.inputs.saison }}
+        run: python -m pipeline.run apifootball-test --saison "$SAISON" > "$RUNNER_TEMP/api_football.json"
       - name: Ergebnis ablegen
         run: |
           git config user.name "spieltagsformel-bot"
