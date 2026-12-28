@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=65781dcf73163b71 -->
+<!-- vorbericht-auto sha=5303e2c61b598943 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -25,7 +25,7 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Montag, 28. Dezember, 00:44 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Montag, 28. Dezember, 15:31 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -66,7 +66,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Frankfurt Platz 8 (Form SUSUN) gegen Schalke Platz 16 (Form UNNSS)
 - **Erwartete Tore:** 2,0 : 1,0
 - **Formel:** 58 % · 25 % · 17 % → Heimsieg
-- **Markt:** 59 % · 21 % · 19 % → Heimsieg
+- **Markt:** 60 % · 21 % · 19 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Frankfurt: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Schalke: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
