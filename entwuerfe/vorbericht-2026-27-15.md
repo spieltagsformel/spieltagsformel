@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=5303e2c61b598943 -->
+<!-- vorbericht-auto sha=576404107d1c468e -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -15,7 +15,7 @@
 
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:
 
-- **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 18 % · 19 % · 64 %
+- **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 17 % · 18 % · 64 %
 - **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
 - **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 58 % · 22 % · 20 %
 
@@ -25,7 +25,7 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Montag, 28. Dezember, 15:31 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Dienstag, 29. Dezember, 14:41 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -78,7 +78,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Paderborn Platz 15 (Form NSNNN) gegen Leipzig Platz 5 (Form SUNNS)
 - **Erwartete Tore:** 1,5 : 1,9
 - **Formel:** 22 % · 27 % · 51 % → Auswärtssieg
-- **Markt:** 18 % · 19 % · 64 % → Auswärtssieg
+- **Markt:** 17 % · 18 % · 64 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Paderborn: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Leipzig: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]

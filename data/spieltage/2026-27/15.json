@@ -1,7 +1,7 @@
 {
  "saison": "2026-27",
  "spieltag": 15,
- "erstellt": "2026-12-28T14:31:40+00:00",
+ "erstellt": "2026-12-29T13:41:02+00:00",
  "quellen": [
   {
    "name": "OpenLigaDB",
@@ -194,11 +194,11 @@
     "gast": 1.01
    },
    "markt": {
-    "p_heim": 0.578,
+    "p_heim": 0.5775,
     "p_remis": 0.2183,
-    "p_gast": 0.2037,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_gast": 0.2041,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -236,10 +236,10 @@
    },
    "markt": {
     "p_heim": 0.5161,
-    "p_remis": 0.2109,
-    "p_gast": 0.273,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_remis": 0.2122,
+    "p_gast": 0.2718,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -276,11 +276,11 @@
     "gast": 1.53
    },
    "markt": {
-    "p_heim": 0.5734,
+    "p_heim": 0.5732,
     "p_remis": 0.2079,
-    "p_gast": 0.2187,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_gast": 0.2189,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -317,11 +317,11 @@
     "gast": 1.01
    },
    "markt": {
-    "p_heim": 0.5954,
+    "p_heim": 0.595,
     "p_remis": 0.2101,
-    "p_gast": 0.1944,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_gast": 0.1949,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -358,11 +358,11 @@
     "gast": 1.47
    },
    "markt": {
-    "p_heim": 0.3142,
-    "p_remis": 0.2656,
-    "p_gast": 0.4202,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_heim": 0.3143,
+    "p_remis": 0.2654,
+    "p_gast": 0.4203,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -399,11 +399,11 @@
     "gast": 1.92
    },
    "markt": {
-    "p_heim": 0.1761,
-    "p_remis": 0.1858,
-    "p_gast": 0.6381,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_heim": 0.1744,
+    "p_remis": 0.1842,
+    "p_gast": 0.6414,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -441,10 +441,10 @@
    },
    "markt": {
     "p_heim": 0.1285,
-    "p_remis": 0.1578,
-    "p_gast": 0.7137,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_remis": 0.1575,
+    "p_gast": 0.714,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -481,11 +481,11 @@
     "gast": 1.07
    },
    "markt": {
-    "p_heim": 0.6013,
-    "p_remis": 0.2115,
-    "p_gast": 0.1871,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_heim": 0.601,
+    "p_remis": 0.2118,
+    "p_gast": 0.1872,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   },
@@ -522,11 +522,11 @@
     "gast": 1.96
    },
    "markt": {
-    "p_heim": 0.1637,
-    "p_remis": 0.1886,
-    "p_gast": 0.6477,
-    "buchmacher": 19,
-    "abruf": "2026-12-28T14:31:40+00:00"
+    "p_heim": 0.1603,
+    "p_remis": 0.1856,
+    "p_gast": 0.6541,
+    "buchmacher": 20,
+    "abruf": "2026-12-29T13:41:02+00:00"
    },
    "ergebnis": null
   }
