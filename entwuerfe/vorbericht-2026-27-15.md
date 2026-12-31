@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=2cd7c483cd9d635b -->
+<!-- vorbericht-auto sha=e420ab188daab7b7 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -16,7 +16,7 @@
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:
 
 - **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 17 % · 18 % · 64 %
-- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
+- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 61 % · 21 % · 18 %
 - **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 58 % · 22 % · 20 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
@@ -25,7 +25,7 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Mittwoch, 30. Dezember, 13:56 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Donnerstag, 31. Dezember, 14:16 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -102,7 +102,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Stuttgart Platz 13 (Form UUNSN) gegen Augsburg Platz 6 (Form SSSNS)
 - **Erwartete Tore:** 2,2 : 1,4
 - **Formel:** 53 % · 26 % · 21 % → Heimsieg
-- **Markt:** 52 % · 21 % · 27 % → Heimsieg
+- **Markt:** 51 % · 21 % · 28 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Stuttgart: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Augsburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -132,7 +132,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Bremen Platz 9 (Form SUNNN) gegen Union Platz 17 (Form NNNNN)
 - **Erwartete Tore:** 1,9 : 1,1
 - **Formel:** 51 % · 27 % · 22 % → Heimsieg
-- **Markt:** 60 % · 21 % · 19 % → Heimsieg
+- **Markt:** 61 % · 21 % · 18 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Bremen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Union: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -146,7 +146,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** HSV Platz 14 (Form NUSNU) gegen Leverkusen Platz 1 (Form SSSSS)
 - **Erwartete Tore:** 1,2 : 2,0
 - **Formel:** 15 % · 24 % · 61 % → Auswärtssieg
-- **Markt:** 16 % · 19 % · 65 % → Auswärtssieg
+- **Markt:** 16 % · 19 % · 66 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** HSV: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Leverkusen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
