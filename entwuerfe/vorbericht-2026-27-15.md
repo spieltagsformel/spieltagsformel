@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=e420ab188daab7b7 -->
+<!-- vorbericht-auto sha=8bad5c20d26e5483 -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -16,8 +16,8 @@
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:
 
 - **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 17 % · 18 % · 64 %
-- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 61 % · 21 % · 18 %
-- **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 58 % · 22 % · 20 %
+- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 61 % · 21 % · 19 %
+- **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 57 % · 22 % · 21 %
 
 [AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
 
@@ -25,7 +25,7 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Donnerstag, 31. Dezember, 14:16 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Freitag, 1. Januar, 14:46 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -36,7 +36,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Dortmund Platz 3 (Form SNSSN) gegen Mainz Platz 12 (Form NSSNU)
 - **Erwartete Tore:** 2,2 : 1,0
 - **Formel:** 66 % · 22 % · 12 % → Heimsieg
-- **Markt:** 58 % · 22 % · 20 % → Heimsieg
+- **Markt:** 57 % · 22 % · 21 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Freitagsspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Voraussichtliche Aufstellung Dortmund:** [PRÜFEN: eigene Zusammenstellung aus mindestens zwei Quellen, verlinkt]
@@ -132,7 +132,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Bremen Platz 9 (Form SUNNN) gegen Union Platz 17 (Form NNNNN)
 - **Erwartete Tore:** 1,9 : 1,1
 - **Formel:** 51 % · 27 % · 22 % → Heimsieg
-- **Markt:** 61 % · 21 % · 18 % → Heimsieg
+- **Markt:** 61 % · 21 % · 19 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Bremen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Union: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
