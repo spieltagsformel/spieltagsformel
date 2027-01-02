@@ -154,6 +154,8 @@ def pruefe_datei(pfad, wurzel="."):
         return befunde
     inhalt = "\n".join(zeilen)
     ist_website = pfad.replace("\\", "/").startswith("website/src/")
+    # Freigegebene Berichte im Blog: gleiche Regeln wie in der Redaktion, dazu keine offenen Platzhalter
+    ist_bericht = pfad.replace("\\", "/").startswith("website/src/berichte/")
     ist_redaktion = "/redaktion/" in pfad.replace("\\", "/")
     ist_social = os.path.basename(pfad).startswith("social-")
     # Newsletter „Nachspielzeit“: entwuerfe/newsletter/nachspielzeit-<saison>-<nr>.md (nr = zuletzt abgerechneter Spieltag)
@@ -177,7 +179,9 @@ def pruefe_datei(pfad, wurzel="."):
 
     # Pflichthinweis 18+ / Hilfsangebot
     braucht_hinweis = False
-    if ist_website:
+    if ist_bericht:
+        braucht_hinweis = True
+    elif ist_website:
         braucht_hinweis = "100-euro" in os.path.basename(pfad)
     elif ist_social or m_nl:
         braucht_hinweis = bool(_EXPERIMENT_RE.search(inhalt))
@@ -196,7 +200,7 @@ def pruefe_datei(pfad, wurzel="."):
             befunde.append(Befund(pfad, 1, "Pflichthinweis unvollständig, es fehlt: " + ", ".join(fehlt)))
 
     # Zahlen nur aus den Daten (Vor-/Nachberichte und ihre Social-Pakete)
-    erlaubt = erlaubte_zahlen(pfad.replace("social-", ""), wurzel) if (ist_redaktion or ist_social) else None
+    erlaubt = erlaubte_zahlen(pfad.replace("social-", ""), wurzel) if (ist_redaktion or ist_social or ist_bericht) else None
     streng = True
     if m_nl:
         # Newsletter: Zahlen aus dem abgerechneten und dem nächsten Spieltag. Nur Hinweis, weil die

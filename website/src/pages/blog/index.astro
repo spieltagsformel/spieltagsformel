@@ -1,0 +1,38 @@
+---
+// Blog: alle Vor- und Nachberichte, neueste zuerst.
+import Basis from "../../layouts/Basis.astro";
+import NewsletterBand from "../../components/NewsletterBand.astro";
+import { nachSpieltagen, ART_TEXT, datumText, saisonText, kurztext } from "../../lib/berichte.js";
+
+const saisons = nachSpieltagen();
+---
+<Basis titel="Blog: Vor- und Nachberichte zur Bundesliga" art="kapitel"
+  beschreibung="Alle Vor- und Nachberichte der Spieltagsformel: die Prognosen vor jedem Bundesliga-Spieltag und die ehrliche Abrechnung danach."
+  kopf={{ titel: "Blog.", text: "Vor jedem Spieltag die Prognosen, danach die Abrechnung. Alle Berichte bleiben hier stehen, auch die mit den Fehlprognosen." }}>
+  <section class="kapitel">
+    <div class="weit">
+      {saisons.length === 0 && <p>Der erste Vorbericht erscheint hier am Donnerstag vor dem nächsten Spieltag.</p>}
+      {saisons.map((s) => (
+        <div class="blog-saison">
+          <h2 class="kapitel-titel klein-titel">Saison {saisonText(s.saison)}</h2>
+          {s.spieltage.map((t) => (
+            <section class="blog-spieltag" aria-label={`${t.nr}. Spieltag`}>
+              <h3 class="tag-titel">{t.nr}. Spieltag</h3>
+              <div class="karten">
+                {t.berichte.map((b) => (
+                  <a class="karte blog-karte" href={b.pfad}>
+                    <span class="leise klein">{ART_TEXT[b.art]}, {datumText(b.geschrieben ?? b.veroeffentlicht)}</span>
+                    <span class="karte-titel">{b.titel}</span>
+                    <p>{kurztext(b)}</p>
+                  </a>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      ))}
+      <p class="kapitel-text">Wie die Prognosen entstehen, steht in <a href="/so-funktioniert-die-formel">So funktioniert die Formel</a>. Wer welche Spiele zeigt, steht in <a href="/wo-laeuft-die-bundesliga">Wo läuft die Bundesliga?</a></p>
+    </div>
+  </section>
+  <NewsletterBand />
+</Basis>

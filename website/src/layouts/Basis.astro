@@ -25,8 +25,9 @@ const robots = INDEXIEREN && indexieren ? "index, follow" : "noindex, nofollow";
 const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 const menue = [
   { href: "/", text: "Spieltag" },
+  { href: "/blog", text: "Blog" },
   { href: "/modell", text: "Modell" },
-  { href: "/100-euro-experiment", text: "100-€-Experiment" },
+  { href: "/100-euro-experiment", text: "100-€-Experiment", kurz: "100 €" },
   { href: "/newsletter", text: "Newsletter" },
 ];
 ---
@@ -64,7 +65,7 @@ const menue = [
         </a>
         <nav class="nav" aria-label="Hauptmenü">
           {menue.map((m) => (
-            <a href={m.href} aria-current={pfad === m.href ? "page" : undefined}>{m.text}</a>
+            <a href={m.href} aria-label={m.kurz ? m.text : undefined} aria-current={pfad === m.href ? "page" : m.href === "/blog" && pfad.startsWith("/spieltag/") ? "true" : undefined}>{m.kurz ? <><span class="nav-lang">{m.text}</span><span class="nav-kurz" aria-hidden="true">{m.kurz}</span></> : m.text}</a>
           ))}
         </nav>
       </div>

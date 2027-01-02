@@ -1,0 +1,35 @@
+---
+// Link-Seite für die Social-Profile (statt Linktree). Zeigt immer die neuesten Berichte.
+// Adresse in den Profilen: spieltagsformel.de/links?utm_source=instagram bzw. =x, =facebook
+import Basis from "../layouts/Basis.astro";
+import { berichte, ART_TEXT } from "../lib/berichte.js";
+
+// Kennzeichnung, damit wir anonym zählen können, welcher Link benutzt wird
+const mit = (pfad, name) => `${pfad}?utm_source=linkseite&utm_campaign=${name}`;
+const vor = berichte.find((b) => b.art === "vorbericht");
+const nach = berichte.find((b) => b.art === "nachbericht");
+const neu = [vor, nach].filter(Boolean).sort((a, b) => berichte.indexOf(a) - berichte.indexOf(b));
+const links = [
+  ...neu.map((b) => ({ href: mit(b.pfad, b.art), text: `${ART_TEXT[b.art]} zum ${b.spieltag}. Spieltag`, unter: b.titel })),
+  { href: mit("/", "start"), text: "Alle Spiele in Zahlen", unter: "Formel und Markt für den nächsten Spieltag" },
+  { href: mit("/newsletter", "newsletter"), text: "Newsletter „Nachspielzeit“", unter: "Jeden Mittwoch, kostenlos" },
+  { href: mit("/so-funktioniert-die-formel", "formel"), text: "So funktioniert die Formel", unter: "Einfach erklärt" },
+  { href: mit("/100-euro-experiment", "experiment"), text: "Das 100-€-Experiment", unter: "Rein rechnerisch, ohne echtes Geld" },
+  { href: mit("/wo-laeuft-die-bundesliga", "tv"), text: "Wo läuft die Bundesliga?", unter: "Sender und Preise 2026/27" },
+  { href: mit("/blog", "blog"), text: "Alle Berichte", unter: "Der Blog mit jedem Spieltag" },
+];
+---
+<Basis titel="Links" art="kapitel" indexieren={false}
+  beschreibung="Alle wichtigen Links der Spieltagsformel: neueste Berichte, Newsletter, Erklärung der Formel und das 100-€-Experiment."
+  kopf={{ titel: "Bundesliga in Zahlen.", text: "Eine Formel sagt jeden Spieltag voraus. Danach rechnen wir ehrlich ab." }}>
+  <section class="kapitel link-kapitel">
+    <div class="weit">
+      <ul class="link-liste">
+        {links.map((l, i) => (
+          <li><a class:list={["link-zeile", { erster: i === 0 }]} href={l.href}><strong>{l.text}</strong><span>{l.unter}</span></a></li>
+        ))}
+      </ul>
+      <p class="klein leise">Keine Wettempfehlungen. 18+ · Glücksspiel kann süchtig machen. Hilfe: <a href="https://www.check-dein-spiel.de/">check-dein-spiel.de</a></p>
+    </div>
+  </section>
+</Basis>
