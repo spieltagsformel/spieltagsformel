@@ -11,11 +11,11 @@ const nach = berichte.find((b) => b.art === "nachbericht");
 const neu = [vor, nach].filter(Boolean).sort((a, b) => berichte.indexOf(a) - berichte.indexOf(b));
 const links = [
   ...neu.map((b) => ({ href: mit(b.pfad, b.art), text: `${ART_TEXT[b.art]} zum ${b.spieltag}. Spieltag`, unter: b.titel })),
+  { href: mit("/wo-laeuft-die-bundesliga", "tv"), text: "Wo läuft die Bundesliga?", unter: "Sender und Preise 2026/27" },
   { href: mit("/", "start"), text: "Alle Spiele in Zahlen", unter: "Formel und Markt für den nächsten Spieltag" },
   { href: mit("/newsletter", "newsletter"), text: "Newsletter „Nachspielzeit“", unter: "Jeden Mittwoch, kostenlos" },
   { href: mit("/so-funktioniert-die-formel", "formel"), text: "So funktioniert die Formel", unter: "Einfach erklärt" },
   { href: mit("/100-euro-experiment", "experiment"), text: "Das 100-€-Experiment", unter: "Rein rechnerisch, ohne echtes Geld" },
-  { href: mit("/wo-laeuft-die-bundesliga", "tv"), text: "Wo läuft die Bundesliga?", unter: "Sender und Preise 2026/27" },
   { href: mit("/blog", "blog"), text: "Alle Berichte", unter: "Der Blog mit jedem Spieltag" },
 ];
 ---
