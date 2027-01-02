@@ -52,6 +52,16 @@ Das Modell rechnet jeden Spieltag nur mit Spielen, die vor dem ersten Anstoß di
 
 `python -m pipeline.run nachbericht` vergleicht Formel, Markt und Tabellen-Regel mit den Ergebnissen (Treffer, RPS), findet die größte Fehlprognose und schreibt einen Entwurf nach `entwuerfe/nachbericht-<saison>-<spieltag>.md`. Platzhalter `[AUS DER REDAKTION: …]` füllt die Redaktion. Ein vorhandener Entwurf wird nicht überschrieben (außer mit `--neu`).
 
+## Bericht im Blog veröffentlichen
+
+Online geht nur, was der Gründer freigegeben hat („Vorbericht passt“). Den Text des Google Docs als Markdown speichern, dann:
+
+```
+python -m pipeline.veroeffentlichen vorbericht --saison 2026-27 --spieltag 15 --quelle text.md
+```
+
+Das Skript lässt den Kasten „Zum Prüfen“ und das Social-Paket weg, ändert den Wortlaut nicht und legt `website/src/berichte/vorbericht-2026-27-15.md` an. Bei offenen Platzhaltern oder Fehlern der Qualitätsprüfung bricht es ab. Nach dem Push auf `main` erscheint der Bericht unter `/spieltag/2026-27/15/vorbericht/`, im Blog, auf der Startseite, auf `/links` und in der Sitemap. Korrigieren: Befehl mit dem neuen Text noch einmal ausführen.
+
 ## Zahl der Woche
 
 Der Nachbericht-Befehl rechnet danach automatisch drei Kandidaten für die „Zahl der Woche“ und speichert sie in `data/zahl-der-woche/<saison>/<spieltag>.json`. `python -m pipeline.run zahl-der-woche --saison 2026` gibt sie als fertigen Block für das Social-Paket und den Newsletter aus. Jeder Kandidat hat eine Zahl, einen Satz, den Rechenweg und die Quelle. Sortiert wird nach einer offen gelegten „Auffälligkeit“ (Regeln in `pipeline/zahl_der_woche.py`); was in der Vorwoche schon dran war, zählt weniger. Die Wahl trifft die Redaktion.

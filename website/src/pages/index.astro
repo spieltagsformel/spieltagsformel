@@ -10,6 +10,7 @@ import {
 } from "../lib/daten.js";
 import Bilanz from "../components/Bilanz.astro";
 import { KIT_URL } from "../lib/newsletter.js";
+import { berichte, bericht, ART_TEXT } from "../lib/berichte.js";
 import { startBeschreibung, websiteSchema } from "../lib/seo.js";
 
 const paket = neuestesPaket();
@@ -36,6 +37,10 @@ if (a) {
 }
 const heldF = held ? werte(held.modell) : null;
 const heldM = held ? werte(held.markt) : null;
+
+// Blog: Vorbericht zum gezeigten Spieltag und die zwei neuesten Berichte
+const vorbericht = paket ? bericht("vorbericht", paket.saison, paket.spieltag) : null;
+const neueste = berichte.slice(0, 2);
 
 ---
 <Basis titel="Spieltagsformel" art="start" beschreibung={startBeschreibung(paket)} schema={websiteSchema()}>
@@ -68,6 +73,7 @@ const heldM = held ? werte(held.markt) : null;
     )}
     <div class="weit held-links">
       {paket && <a class="knopf" href="#spiele">{anzahl === 9 ? "Alle neun Spiele" : "Alle Spiele"}</a>}
+      {vorbericht && <a class="link-hell" href={vorbericht.pfad}>Vorbericht zum {paket.spieltag}. Spieltag</a>}
       <a class="link-hell" href="/modell">Warum die Formel anders rechnet</a>
     </div>
   </section>
@@ -98,6 +104,23 @@ const heldM = held ? werte(held.markt) : null;
     </section>
   ) : (
     <section class="kapitel"><div class="weit"><p>Die erste Prognose erscheint hier, sobald das Datenpaket für den nächsten Spieltag vorliegt.</p></div></section>
+  )}
+
+  {neueste.length > 0 && (
+    <section class="kapitel" aria-labelledby="blog-titel" style="padding-top: 0">
+      <div class="weit">
+        <h2 id="blog-titel" class="kapitel-titel klein-titel">Aus dem Blog.</h2>
+        <div class="karten">
+          {neueste.map((b) => (
+            <a class="karte blog-karte" href={b.pfad}>
+              <span class="leise klein">{ART_TEXT[b.art]} zum {b.spieltag}. Spieltag</span>
+              <span class="karte-titel">{b.titel}</span>
+            </a>
+          ))}
+        </div>
+        <p class="abstand-oben"><a href="/blog">Alle Berichte</a></p>
+      </div>
+    </section>
   )}
 
   <section class="kapitel grau" aria-labelledby="bilanz-titel">

@@ -1,0 +1,48 @@
+---
+// Ein Vor- oder Nachbericht: /spieltag/2026-27/15/vorbericht/
+import Basis from "../../../../layouts/Basis.astro";
+import NewsletterBand from "../../../../components/NewsletterBand.astro";
+import { berichte, bericht, ART_TEXT, datumText, festeProzent, suchTitel, kurztext } from "../../../../lib/berichte.js";
+import { beitragSchema } from "../../../../lib/seo.js";
+
+export function getStaticPaths() {
+  return berichte.map((b) => ({ params: { saison: b.saison, nr: String(b.spieltag), art: b.art } }));
+}
+const { saison, nr, art } = Astro.params;
+const b = bericht(art, saison, nr);
+const text = festeProzent(await b.modul.compiledContent());
+const gegenstueck = bericht(art === "vorbericht" ? "nachbericht" : "vorbericht", saison, nr);
+const gleiche = berichte.filter((x) => x.art === art);
+const i = gleiche.indexOf(b);
+const neuer = gleiche[i - 1];
+const aelter = gleiche[i + 1];
+const schema = beitragSchema({
+  titel: b.titel, beschreibung: kurztext(b), pfad: b.pfad,
+  veroeffentlicht: b.veroeffentlicht, geaendert: b.geaendert,
+  brotkrumen: [{ name: "Blog", pfad: "/blog/" }, { name: `${nr}. Spieltag, ${ART_TEXT[art]}`, pfad: b.pfad }],
+});
+---
+<Basis titel={suchTitel(b)} beschreibung={kurztext(b)} schema={schema} art="kapitel"
+  kopf={{ vorzeile: "Blog", vorzeileLink: "/blog", titel: b.titel }}>
+  <section class="kapitel">
+    <div class="weit">
+      <div class="spalte">
+        <p class="leise klein">
+          {b.geschrieben
+            ? `Geschrieben am ${datumText(b.geschrieben)}, in unserem Probelauf vor dem Start. Veröffentlicht am ${datumText(b.veroeffentlicht)}.`
+            : `Veröffentlicht am ${datumText(b.veroeffentlicht)}.`}
+          {b.geaendert && ` Geändert am ${datumText(b.geaendert)}.`}
+        </p>
+        <article class="beitrag bericht" set:html={text} />
+        <nav class="bericht-weiter" aria-label="Weitere Berichte">
+          {gegenstueck && <a href={gegenstueck.pfad}>{ART_TEXT[gegenstueck.art]} zum {nr}. Spieltag</a>}
+          {neuer && <a href={neuer.pfad}>{ART_TEXT[art]} zum {neuer.spieltag}. Spieltag</a>}
+          {aelter && <a href={aelter.pfad}>{ART_TEXT[art]} zum {aelter.spieltag}. Spieltag</a>}
+          <a href="/blog">Alle Berichte</a>
+          <a href="/modell">So gut ist die Formel bisher</a>
+        </nav>
+      </div>
+    </div>
+  </section>
+  <NewsletterBand />
+</Basis>
