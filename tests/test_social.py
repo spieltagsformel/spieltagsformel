@@ -68,7 +68,25 @@ class TestTexte(unittest.TestCase):
         self.assertIn("18+ · Glücksspiel kann süchtig machen", t["instagram"])
         self.assertIn("112,60 €", t["instagram"])
         self.assertIn("18+", t["x"])
+        self.assertIn("hättet ihr", t["x"])
         self.assertLessEqual(texte.x_laenge(t["x"]), 280)
+
+    def test_stil_frage_und_einladung(self):
+        """STIL.md: eine Frage an die Community, höchstens ein Ausrufezeichen, klare Einladung."""
+        for name, t in self.alle().items():
+            if name == "vorbericht":
+                continue
+            self.assertIn("Hättet ihr", t["instagram"], name)
+            self.assertIn("Erfahre mehr unter: spieltagsformel.de", t["x"], name)
+            for s in t.values():
+                self.assertLessEqual(s.count("!"), 1, name)
+
+    def test_frage_passt_zum_ergebnis(self):
+        d = {"heim": "RB Leipzig", "gast": "Borussia Dortmund", "ergebnis": "heim"}
+        self.assertEqual(texte._frage(d), "Hättet ihr Leipzig den Sieg zugetraut?")
+        self.assertEqual(texte._frage({**d, "ergebnis": "gast"}), "Hättet ihr Dortmund den Sieg zugetraut?")
+        self.assertIn("Remis", texte._frage({**d, "ergebnis": "remis"}))
+        self.assertIn("Wie viele", texte._frage(None))
 
     def test_link_und_einordnung(self):
         for name, t in self.alle().items():

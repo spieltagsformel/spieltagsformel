@@ -2,6 +2,7 @@
 
 Alle Zahlen kommen aus denselben Dateien wie die Grafiken. Keine Wett-Sprache
 („Tipp“, „Quote“, „sicher“); das prüft auch der Test.
+Schreibstil von Reel und Zahl der Woche: STIL.md.
 """
 import re
 
@@ -36,6 +37,23 @@ def vorbericht(paket):
 PFLICHT = "Rechnerisches Experiment, kein echtes Geld · 18+ · Glücksspiel kann süchtig machen · check-dein-spiel.de"
 
 
+def _erster_passender(*varianten):
+    """Die erste Fassung, die in einen X-Post passt (von ausführlich nach kurz)."""
+    for v in varianten:
+        if x_laenge(v) <= X_GRENZE:
+            return v
+    return varianten[-1]
+
+
+def _frage(d):
+    """Offene Frage an die Community zur größten Fehlprognose (STIL.md, Regel 2)."""
+    if not d:
+        return "Wie viele hättet ihr richtig gehabt?"
+    if d["ergebnis"] == "remis":
+        return "Hättet ihr das Remis kommen sehen?"
+    return f"Hättet ihr {kurz(d[d['ergebnis']])} den Sieg zugetraut?"
+
+
 def reel(bericht, konto=None):
     z = bericht["zusammenfassung"]
     f, m = z["formel"], z.get("markt")
@@ -43,31 +61,39 @@ def reel(bericht, konto=None):
     kopf = f"{f['treffer']} von {f['n']}: So oft lag die Formel am {tag}. Spieltag richtig."
     markt = f" Der Markt kam auf {m['treffer']}." if m else ""
     d = z.get("daneben")
+    if not (d and d.get("formel") and not d["formel"]["treffer"]):
+        d = None
     daneben = ""
-    if d and d.get("formel") and not d["formel"]["treffer"]:
+    if d:
         daneben = (f"Am weitesten daneben: {kurz(d['heim'])} – {kurz(d['gast'])} ({d['tore']}). "
                    f"{WORT[d['ergebnis']]} hatte die Formel nur bei {_pz(d['formel']['p_ergebnis'])}.")
+    frage = _frage(d)
     stand = ""
     if konto:
-        stand = ("Kontostand im 100-€-Experiment: " + ", ".join(f"{n} {w}" for n, w in konto["strategien"]) + ".\n\n")
-    ig = (f"{kopf}{markt}\n\n" + (f"{daneben}\n\n" if daneben else "") + stand +
-          "Richtig heißt: Der wahrscheinlichste Ausgang der Formel ist eingetreten. "
-          "Die ganze Abrechnung mit allen Zahlen: Link im Profil.\n\n" + (f"{PFLICHT}\n\n" if konto else "") + TAGS)
-    schluss = (f"Ganze Abrechnung: {URL}" + ("\n\nIm Video auch der Kontostand unseres Rechenexperiments (kein echtes Geld, 18+)."
-                                             if konto else ""))
-    x = f"{kopf}{markt}\n\n" + (f"{daneben}\n\n" if daneben else "") + schluss
-    if x_laenge(x) > X_GRENZE:
-        x = f"{kopf}{markt}\n\n{schluss}"
+        stand = "Kontostand im 100-€-Experiment: " + ", ".join(f"{n} {w}" for n, w in konto["strategien"]) + "."
+    ig = "\n\n".join(t for t in (
+        f"{kopf}{markt}", f"{daneben} {frage}".strip(), stand,
+        "Richtig heißt: Der wahrscheinlichste Ausgang der Formel ist eingetreten.",
+        "Du willst die ganze Abrechnung mit allen Zahlen lesen? Link im Profil.",
+        PFLICHT if konto else "", TAGS) if t)
+    schluss = f"Erfahre mehr unter: {URL}"
+    if konto:
+        schluss += "\n\nIm Video auch der Kontostand unseres Rechenexperiments (kein echtes Geld, 18+)."
+    x = _erster_passender(
+        "\n\n".join((f"{kopf}{markt}", f"{daneben} {frage}".strip(), schluss)),
+        f"{kopf}{markt} {_frage(None)}\n\n{schluss}",
+        f"{kopf}{markt}\n\n{schluss}")
     return {"instagram": ig, "x": x}
 
 
 def zahl(zdw, k):
-    satz = k["satz"]
-    ig = (f"{k['zahl']} – {satz}\n\nJeden Mittwoch eine Zahl aus dem Spieltag, mit Rechenweg. "
-          f"Mehr davon im Newsletter „Nachspielzeit“: Link im Profil.\n\n{TAGS}")
-    x = f"Die Zahl der Woche: {k['zahl']} – {satz}\n\n{URL}"
-    if x_laenge(x) > X_GRENZE:
-        x = f"Die Zahl der Woche: {k['zahl']}.\n\n{URL}"
+    satz = k["satz"][0].upper() + k["satz"][1:]
+    hook, frage = f"{k['zahl']}!", "Hättet ihr das gedacht?"
+    ig = (f"{hook}\n\n{satz} {frage}\n\nJeden Mittwoch eine Zahl aus dem Spieltag, mit Rechenweg. "
+          f"Du willst mehr davon? Hol dir unseren kostenlosen Newsletter „Nachspielzeit“: Link im Profil.\n\n{TAGS}")
+    schluss = f"Erfahre mehr unter: {URL}"
+    x = _erster_passender(f"{hook}\n\n{satz} {frage}\n\n{schluss}", f"{hook}\n\n{satz}\n\n{schluss}",
+                          f"Die Zahl der Woche: {hook}\n\n{schluss}")
     return {"instagram": ig, "x": x}
 
 
