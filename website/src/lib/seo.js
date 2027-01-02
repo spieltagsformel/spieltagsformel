@@ -7,7 +7,7 @@ export const MARKE = "Spieltagsformel";
 // Launch-Schalter: Bis zum Launch (8.1.2027) bleibt die Seite für Suchmaschinen gesperrt.
 // Am Launch-Tag nur diese Zeile auf `true` setzen. Dann ändern sich automatisch
 // das robots-Meta-Tag aller Seiten und die robots.txt (inkl. Verweis auf die Sitemap).
-export const INDEXIEREN = false;
+export const INDEXIEREN = true;
 
 export const TITEL_MAX = 60;
 export const BESCHREIBUNG_MAX = 155;
