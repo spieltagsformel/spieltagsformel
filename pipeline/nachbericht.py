@@ -131,7 +131,7 @@ def text(paket, zeilen, z, bilanz=None, kurz=lambda n: n, konto=None):
                   f"Am meisten überrascht hat die Formel **{kurz(d['heim'])} – {kurz(d['gast'])} ({d['tore']})**. "
                   f"Für dieses Ergebnis ({WORT[d['ergebnis']]}) hatte sie nur **{_pz(d['formel']['p_ergebnis'])}** berechnet"
                   + (f", der Markt {_pz(d['markt']['p_ergebnis'])}." if "markt" in d else "."),
-                  "", "[AUS DER REDAKTION: Was ist passiert? Ein Satz Selbstironie, dann die Erklärung aus den Zahlen.]", ""]
+                  "", "[AUS DER REDAKTION: Was ist passiert? Erklärung aus den Zahlen, am Ende eine nüchterne Folgerung, siehe STIL.md.]", ""]
     v = z["volltreffer"]
     if v:
         teile += [f"Am sichersten richtig lag sie bei **{kurz(v['heim'])} – {kurz(v['gast'])} ({v['tore']})** mit {_pz(v['formel']['p_ergebnis'])} für den {WORT[v['ergebnis']]}.", ""]

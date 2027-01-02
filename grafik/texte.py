@@ -24,13 +24,30 @@ def _pz(p):
     return f"{round(p * 100)} %"
 
 
+def _wahl(nr, *varianten):
+    """Wechselt mit dem Spieltag durch die Formulierungen (STIL.md: Abwechslung geht vor Baustein)."""
+    return varianten[nr % len(varianten)]
+
+
+def _einladung(nr):
+    """Einladung zur Website für X."""
+    return _wahl(nr, f"Erfahre mehr unter: {URL}", f"Alle Zahlen dazu findest du auf {URL}",
+                 f"Neugierig, wie das zustande kommt? {URL}", f"Die Details liest du hier: {URL}",
+                 f"Schau dir die Rechnung an: {URL}")
+
+
 def vorbericht(paket):
+    nr, n = paket["spieltag"], len(paket["spiele"])
     titel, unter = aussage(paket)
-    ig = (f"{titel}.\n\n{unter}\n\n"
-          f"Alle {len(paket['spiele'])} Spiele des {paket['spieltag']}. Spieltags mit Wahrscheinlichkeiten, "
-          f"Form und Marktvergleich: Link im Profil.\n\n"
-          f"Wahrscheinlichkeiten, keine Wettempfehlung.\n\n{TAGS}")
-    x = f"{titel}.\n\n{unter}\n\nAlle Spiele des {paket['spieltag']}. Spieltags: {URL}"
+    frage = _wahl(nr, "Seht ihr das auch so?", "Welches Ergebnis habt ihr im Kopf?", "Bei welchem Spiel haltet ihr dagegen?",
+                  "Auf welches Spiel freut ihr euch am meisten?", "Wo liegt die Formel diesmal daneben?")
+    alle = _wahl(nr, f"Alle {n} Spiele des {nr}. Spieltags mit Wahrscheinlichkeiten, Form und Marktvergleich: Link im Profil.",
+                 f"Du willst alle {n} Spiele im Detail sehen? Link im Profil.",
+                 f"Was die Formel zu den anderen Spielen sagt und wo der Markt widerspricht: Link im Profil.",
+                 f"Den ganzen Vorbericht zum {nr}. Spieltag findest du über den Link im Profil.")
+    ig = f"{titel}.\n\n{unter} {frage}\n\n{alle}\n\nWahrscheinlichkeiten, keine Wettempfehlung.\n\n{TAGS}"
+    schluss = f"Alle Spiele des {nr}. Spieltags: {URL}"
+    x = _erster_passender(f"{titel}.\n\n{unter} {frage}\n\n{schluss}", f"{titel}.\n\n{unter}\n\n{schluss}")
     return {"instagram": ig, "x": x}
 
 
@@ -45,53 +62,76 @@ def _erster_passender(*varianten):
     return varianten[-1]
 
 
-def _frage(d):
+def _frage(d, nr=0):
     """Offene Frage an die Community zur größten Fehlprognose (STIL.md, Regel 2)."""
     if not d:
-        return "Wie viele hättet ihr richtig gehabt?"
+        return _wahl(nr, "Wie viele hättet ihr richtig gehabt?", "Wart ihr besser?", "Wer von euch hatte mehr?",
+                     "Hättet ihr das geschafft?")
     if d["ergebnis"] == "remis":
-        return "Hättet ihr das Remis kommen sehen?"
-    return f"Hättet ihr {kurz(d[d['ergebnis']])} den Sieg zugetraut?"
+        return _wahl(nr, "Hättet ihr das Remis kommen sehen?", "Wer von euch hatte hier ein Unentschieden im Kopf?",
+                     "Lag das Remis für euch in der Luft?", "Hat euch die Punkteteilung überrascht?")
+    team = kurz(d[d["ergebnis"]])
+    return _wahl(nr, f"Hättet ihr {team} den Sieg zugetraut?", f"Wer von euch hatte {team} vorn?",
+                 f"Hat euch der Sieg von {team} überrascht?", f"Habt ihr an {team} geglaubt?")
 
 
 def reel(bericht, konto=None):
     z = bericht["zusammenfassung"]
     f, m = z["formel"], z.get("markt")
-    tag = bericht["spieltag"]
-    kopf = f"{f['treffer']} von {f['n']}: So oft lag die Formel am {tag}. Spieltag richtig."
-    markt = f" Der Markt kam auf {m['treffer']}." if m else ""
+    nr = bericht["spieltag"]
+    t, n = f["treffer"], f["n"]
+    kopf = _wahl(nr, f"{t} von {n} Spielen richtig: Das ist die Bilanz der Formel am {nr}. Spieltag.",
+                 f"Der {nr}. Spieltag ist abgerechnet: {t} von {n} Spielen richtig.",
+                 f"{t} von {n}: So oft lag die Formel am {nr}. Spieltag richtig.",
+                 f"Wie gut war die Formel am {nr}. Spieltag? {t} von {n} richtig.",
+                 f"{n} Spiele, {t} davon richtig eingeschätzt: der {nr}. Spieltag aus Sicht der Formel.")
+    markt = (" " + _wahl(nr, f"Der Markt schaffte {m['treffer']}.", f"Der Markt kommt auf {m['treffer']}.",
+                         f"Beim Markt waren es {m['treffer']}.")) if m else ""
     d = z.get("daneben")
     if not (d and d.get("formel") and not d["formel"]["treffer"]):
         d = None
     daneben = ""
     if d:
-        daneben = (f"Am weitesten daneben: {kurz(d['heim'])} – {kurz(d['gast'])} ({d['tore']}). "
-                   f"{WORT[d['ergebnis']]} hatte die Formel nur bei {_pz(d['formel']['p_ergebnis'])}.")
-    frage = _frage(d)
+        spiel, p = f"{kurz(d['heim'])} – {kurz(d['gast'])} ({d['tore']})", _pz(d["formel"]["p_ergebnis"])
+        wort = WORT[d["ergebnis"]]
+        daneben = _wahl(nr, f"Der größte Irrtum: {spiel}. Für {wort} standen nur {p} auf dem Zettel.",
+                        f"Am weitesten daneben lag die Formel bei {spiel}: {wort} sah sie nur bei {p}.",
+                        f"Am weitesten daneben: {spiel}. {wort} hatte die Formel nur bei {p}.",
+                        f"Überrascht hat die Formel {spiel}. Dem Ausgang {wort} gab sie nur {p}.")
+    frage = _frage(d, nr)
     stand = ""
     if konto:
-        stand = "Kontostand im 100-€-Experiment: " + ", ".join(f"{n} {w}" for n, w in konto["strategien"]) + "."
-    ig = "\n\n".join(t for t in (
+        stand = "Kontostand im 100-€-Experiment: " + ", ".join(f"{a} {w}" for a, w in konto["strategien"]) + "."
+    mehr = _wahl(nr, "Du willst die ganze Abrechnung mit allen Zahlen lesen? Link im Profil.",
+                 "Die komplette Abrechnung, Spiel für Spiel: Link im Profil.",
+                 "Warum das so kam, liest du im Nachbericht. Link im Profil.",
+                 "Alle Spiele und der Vergleich mit dem Markt: Link im Profil.")
+    ig = "\n\n".join(x for x in (
         f"{kopf}{markt}", f"{daneben} {frage}".strip(), stand,
-        "Richtig heißt: Der wahrscheinlichste Ausgang der Formel ist eingetreten.",
-        "Du willst die ganze Abrechnung mit allen Zahlen lesen? Link im Profil.",
-        PFLICHT if konto else "", TAGS) if t)
-    schluss = f"Erfahre mehr unter: {URL}"
+        "Richtig heißt: Der wahrscheinlichste Ausgang der Formel ist eingetreten.", mehr,
+        PFLICHT if konto else "", TAGS) if x)
+    schluss = _einladung(nr)
     if konto:
         schluss += "\n\nIm Video auch der Kontostand unseres Rechenexperiments (kein echtes Geld, 18+)."
     x = _erster_passender(
         "\n\n".join((f"{kopf}{markt}", f"{daneben} {frage}".strip(), schluss)),
-        f"{kopf}{markt} {_frage(None)}\n\n{schluss}",
+        f"{kopf}{markt} {_frage(None, nr)}\n\n{schluss}",
         f"{kopf}{markt}\n\n{schluss}")
     return {"instagram": ig, "x": x}
 
 
 def zahl(zdw, k):
+    nr = zdw["spieltag"]
     satz = k["satz"][0].upper() + k["satz"][1:]
-    hook, frage = f"{k['zahl']}!", "Hättet ihr das gedacht?"
-    ig = (f"{hook}\n\n{satz} {frage}\n\nJeden Mittwoch eine Zahl aus dem Spieltag, mit Rechenweg. "
-          f"Du willst mehr davon? Hol dir unseren kostenlosen Newsletter „Nachspielzeit“: Link im Profil.\n\n{TAGS}")
-    schluss = f"Erfahre mehr unter: {URL}"
+    hook = f"{k['zahl']}!"
+    frage = _wahl(nr, "Hättet ihr das gedacht?", "Überrascht euch das?", "Was sagt ihr dazu?", "Hattet ihr das auf dem Schirm?",
+                  "Zufall oder Muster?")
+    mehr = _wahl(nr, "Du willst mehr davon? Hol dir unseren kostenlosen Newsletter „Nachspielzeit“: Link im Profil.",
+                 "Jeden Mittwoch rechnen wir eine Zahl vor. Im Newsletter „Nachspielzeit“ liest du mehr dazu: Link im Profil.",
+                 "So eine Zahl bekommst du jede Woche auch per Mail, kostenlos in der „Nachspielzeit“: Link im Profil.",
+                 "Wie wir darauf kommen, steht im Bild. Noch mehr Zahlen gibt es im Newsletter „Nachspielzeit“: Link im Profil.")
+    ig = f"{hook}\n\n{satz} {frage}\n\n{mehr}\n\n{TAGS}"
+    schluss = _einladung(nr + 2)  # versetzt, damit Reel und Zahl derselben Woche verschieden einladen
     x = _erster_passender(f"{hook}\n\n{satz} {frage}\n\n{schluss}", f"{hook}\n\n{satz}\n\n{schluss}",
                           f"Die Zahl der Woche: {hook}\n\n{schluss}")
     return {"instagram": ig, "x": x}

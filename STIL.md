@@ -1,11 +1,23 @@
-# Schreibstil: Nachbericht und Social Media
+# Schreibstil: Vorbericht, Nachbericht und Social Media
 
-Abgeleitet aus der eigenen Fassung der Redaktion zum Nachbericht von Spieltag 14 (2.1.2027), verglichen mit dem Autopilot-Text.
-Gilt für Nachberichte und die Social-Texte dazu. **Für Vorberichte folgt ein eigener Abschnitt**, sobald die Redaktion ein Muster geliefert hat.
+Abgeleitet aus den eigenen Fassungen der Redaktion zu Vorbericht und Nachbericht von Spieltag 14 (2.1.2027), verglichen mit den Autopilot-Texten.
 
-Grundlage ist ein einzelner Text mit wenigen, gezielten Änderungen. Was hier nicht steht, hat die Redaktion unverändert gelassen und bleibt, wie es ist: Aufbau, Überschriften, Tabelle, Erklärungen zu RPS und Brier, kurze sachliche Sätze.
+Grundlage sind zwei Texte mit wenigen, gezielten Änderungen. Was hier nicht steht, hat die Redaktion unverändert gelassen und bleibt, wie es ist: Aufbau, Überschriften, Tabelle, Erklärungen zu RPS und Brier, kurze sachliche Sätze.
+
+## Abwechslung geht vor Baustein
+
+Die Beispiele hier zeigen den **Ton**, sie sind keine Textbausteine. Wer jede Woche liest, soll nie denselben Satz wiederfinden (Wunsch der Redaktion vom 2.1.2027).
+
+- Vor dem Schreiben die letzten vier Ausgaben derselben Art lesen (`entwuerfe/redaktion/`).
+- Nicht wiederholen: Titelmuster, ersten Satz, Schlusssätze der Absätze, Leserfrage, Einladung zum Newsletter, auffällige Bilder („kalt erwischt“, „Torfestival“).
+- Auch die Bauart wechseln: mal mit der Frage beginnen, mal mit der Zahl, mal mit dem Spiel. „Lob, Haken, Frage“ ist eine Möglichkeit, nicht das Schema jeder Woche.
+- Negativbeispiel: „… erwischt die Formel bei 15 % kalt“ (Spieltag 12) und „… erwischt die Formel bei 12 % kalt“ (Spieltag 13).
+- Gleich bleiben dürfen: Überschriften, Tabellen, Datenzeilen, Erklärungen der Kennzahlen, Quellen und Pflichthinweise. Daran finden sich Stammleser zurecht.
+- Sätze aus diesem Leitfaden höchstens alle paar Wochen wörtlich verwenden.
 
 ## Die Regeln
+
+Sie gelten für Nachbericht und Social Media, sinngemäß auch für den Vorbericht.
 
 1. **Nüchtern schließen statt Pointe.** Die Formel spielt am Absatzende keine Figur mit Gefühlen oder Ausreden. Der Absatz endet mit einer klaren Folgerung.
    - So: „Daraus wird die Formel lernen müssen.“
@@ -23,6 +35,15 @@ Grundlage ist ein einzelner Text mit wenigen, gezielten Änderungen. Was hier ni
    - In X-Posts: „Erfahre mehr unter: spieltagsformel.de“ statt nur der Adresse.
 6. **Social darf lauter sein.** Der Aufmacher mit der Zahl bekommt ein Ausrufezeichen: „20 Prozentpunkte!“ Höchstens eines je Post, im Nachbericht keines.
 7. **Anrede:** „du“ bei Einladungen (Newsletter, Website), „ihr“ bei Fragen an die Community. Absender bleibt „wir“, nie „ich“.
+
+## Zusätzlich im Vorbericht
+
+1. **Keine Meinung der Redaktion, sondern eine Frage.** Nach „Formel gegen Markt“ steht kein „Wir folgen eher dem Markt, weil …“, sondern eine kurze, konkrete Frage zum wichtigsten Spiel, die an den letzten Gedanken anschließt: „Können die Dortmunder diese Ausfälle auffangen?“
+2. **Kein Schlusswort.** Der Abschnitt „Worauf wir an diesem Wochenende achten“ entfällt. Nach dem letzten Spiel folgt direkt „So rechnen wir“.
+3. **Keine leeren Zeilen veröffentlichen.** Gibt es keine verlässliche Aufstellung, entfällt die Zeile ganz. Der Hinweis darauf gehört in den Kasten „Zum Prüfen“.
+4. **Flüssig statt verkürzt:** „den Tabellenführer aus Dortmund“ statt „Tabellenführer Dortmund“.
+5. **„Am ausgeglichensten“** statt „am offensten“, als Partie „bei Freiburg gegen Stuttgart“. „Das offenste Spiel“ ist als Abwechslung erlaubt.
+6. **Keine Technik im Fließtext:** „Unser Elo-Modell“ ohne Versionsnummer. Die Version steht in Logbuch und Grafik.
 
 ## Was trotz Stil immer gilt
 

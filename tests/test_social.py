@@ -64,29 +64,59 @@ class TestTexte(unittest.TestCase):
 
     def test_reel_mit_kontostand_hat_pflichthinweis(self):
         konto = {"strategien": [["A · Favoritenfan", "112,60 €"], ["B · Der Vorsichtige", "106,30 €"], ["C · Value-Jäger", "87,89 €"]]}
+        for nr in range(15, 35):
+            x = texte.reel({**lade(BERICHT), "spieltag": nr}, konto)["x"]
+            self.assertIn("?", x, nr)
+            self.assertIn("18+", x, nr)
+            self.assertLessEqual(texte.x_laenge(x), 280, nr)
         t = texte.reel(lade(BERICHT), konto)
         self.assertIn("18+ · Glücksspiel kann süchtig machen", t["instagram"])
         self.assertIn("112,60 €", t["instagram"])
         self.assertIn("18+", t["x"])
-        self.assertIn("hättet ihr", t["x"])
+        self.assertIn("?", t["x"])
         self.assertLessEqual(texte.x_laenge(t["x"]), 280)
 
-    def test_stil_frage_und_einladung(self):
-        """STIL.md: eine Frage an die Community, höchstens ein Ausrufezeichen, klare Einladung."""
-        for name, t in self.alle().items():
-            if name == "vorbericht":
-                continue
-            self.assertIn("Hättet ihr", t["instagram"], name)
-            self.assertIn("Erfahre mehr unter: spieltagsformel.de", t["x"], name)
-            for s in t.values():
-                self.assertLessEqual(s.count("!"), 1, name)
+    def saison(self):
+        """Dieselben Daten, als lägen sie an zehn verschiedenen Spieltagen."""
+        for nr in range(15, 25):
+            zdw = {**lade(ZDW), "spieltag": nr}
+            yield nr, {"reel": texte.reel({**lade(BERICHT), "spieltag": nr}),
+                       "vorbericht": texte.vorbericht({**lade(PAKET), "spieltag": nr}),
+                       **{f"zahl-{k['typ']}": texte.zahl(zdw, k) for k in zdw["kandidaten"]}}
+
+    def test_jede_variante_haelt_die_regeln(self):
+        for nr, alle in self.saison():
+            for name, t in alle.items():
+                self.assertLessEqual(texte.x_laenge(t["x"]), 280, (nr, name))
+                self.assertIn("spieltagsformel.de", t["x"], (nr, name))
+                self.assertIn("Link im Profil", t["instagram"], (nr, name))
+                for s in t.values():
+                    self.assertIn("?", s, (nr, name))
+                    self.assertLessEqual(s.count("!"), 1, (nr, name))
+                    self.assertIsNone(VERBOTEN.search(s.replace("Wettempfehlung", "")), (nr, name, s))
+
+    def test_abwechslung_von_woche_zu_woche(self):
+        """Aus STIL.md: kein Satz steht zwei Wochen in Folge da (außer Zahlen-, Pflicht- und Tag-Zeilen)."""
+        fest = ("Richtig heißt", "Wahrscheinlichkeiten, keine", "#", "Alle Spiele des")
+        vorher = None
+        for nr, alle in self.saison():
+            saetze = {name: {z for z in t["instagram"].split("\n\n") if not z.startswith(fest)}
+                      for name, t in alle.items() if name in ("reel", "vorbericht")}
+            if vorher:
+                for name in saetze:
+                    self.assertFalse(saetze[name] & vorher[name], (nr, name))
+            vorher = saetze
+
+    def test_reel_und_zahl_laden_verschieden_ein(self):
+        for nr in range(15, 25):
+            self.assertNotEqual(texte._einladung(nr), texte._einladung(nr + 2))
 
     def test_frage_passt_zum_ergebnis(self):
         d = {"heim": "RB Leipzig", "gast": "Borussia Dortmund", "ergebnis": "heim"}
-        self.assertEqual(texte._frage(d), "Hättet ihr Leipzig den Sieg zugetraut?")
-        self.assertEqual(texte._frage({**d, "ergebnis": "gast"}), "Hättet ihr Dortmund den Sieg zugetraut?")
-        self.assertIn("Remis", texte._frage({**d, "ergebnis": "remis"}))
-        self.assertIn("Wie viele", texte._frage(None))
+        for nr in range(4):
+            self.assertIn("Leipzig", texte._frage(d, nr))
+            self.assertIn("Dortmund", texte._frage({**d, "ergebnis": "gast"}, nr))
+            self.assertNotIn("Leipzig", texte._frage({**d, "ergebnis": "remis"}, nr))
 
     def test_link_und_einordnung(self):
         for name, t in self.alle().items():
