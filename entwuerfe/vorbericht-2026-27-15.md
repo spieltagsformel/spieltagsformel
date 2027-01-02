@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=8eacb6c60a666d4b -->
+<!-- vorbericht-auto sha=bd4d20e27c6447fc -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -15,9 +15,9 @@
 
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:
 
-- **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 17 % · 18 % · 64 %
-- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
-- **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 57 % · 22 % · 21 %
+- **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 17 % · 18 % · 65 %
+- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 61 % · 21 % · 18 %
+- **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 58 % · 22 % · 21 %
 
 [AUS DER REDAKTION: eine kurze, offene Frage an die Leser zum wichtigsten Spiel, siehe STIL.md]
 
@@ -25,7 +25,7 @@ Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne 
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Samstag, 2. Januar, 13:23 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Samstag, 2. Januar, 19:45 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -36,7 +36,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Dortmund Platz 3 (Form SNSSN) gegen Mainz Platz 12 (Form NSSNU)
 - **Erwartete Tore:** 2,2 : 1,0
 - **Formel:** 66 % · 22 % · 12 % → Heimsieg
-- **Markt:** 57 % · 22 % · 21 % → Heimsieg
+- **Markt:** 58 % · 22 % · 21 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Freitagsspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Voraussichtliche Aufstellung Dortmund:** [PRÜFEN: eigene Zusammenstellung aus mindestens zwei Quellen, verlinkt]
@@ -66,7 +66,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Frankfurt Platz 8 (Form SUSUN) gegen Schalke Platz 16 (Form UNNSS)
 - **Erwartete Tore:** 2,0 : 1,0
 - **Formel:** 58 % · 25 % · 17 % → Heimsieg
-- **Markt:** 59 % · 21 % · 20 % → Heimsieg
+- **Markt:** 60 % · 21 % · 20 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Frankfurt: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Schalke: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -78,7 +78,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Paderborn Platz 15 (Form NSNNN) gegen Leipzig Platz 5 (Form SUNNS)
 - **Erwartete Tore:** 1,5 : 1,9
 - **Formel:** 22 % · 27 % · 51 % → Auswärtssieg
-- **Markt:** 17 % · 18 % · 64 % → Auswärtssieg
+- **Markt:** 17 % · 18 % · 65 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Paderborn: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Leipzig: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -132,7 +132,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Bremen Platz 9 (Form SUNNN) gegen Union Platz 17 (Form NNNNN)
 - **Erwartete Tore:** 1,9 : 1,1
 - **Formel:** 51 % · 27 % · 22 % → Heimsieg
-- **Markt:** 60 % · 21 % · 19 % → Heimsieg
+- **Markt:** 61 % · 21 % · 18 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Bremen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Union: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
