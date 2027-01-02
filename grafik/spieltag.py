@@ -16,7 +16,13 @@ def aussage(paket):
     else:
         fav, geg, p = kurz(top["gast"]), kurz(top["heim"]), m["p_gast"]
     offen = sum(1 for s in spiele if staerkster(s) < 0.40)
-    titel = f"{fav} ist der klarste Favorit: {prozent(p)} gegen {geg}"
+    # Wechselt mit dem Spieltag, damit nicht jede Woche derselbe Satz auf der Grafik steht (STIL.md)
+    titel = (
+        f"{fav} ist der klarste Favorit: {prozent(p)} gegen {geg}",
+        f"{prozent(p)} gegen {geg}: Klarer als {fav} liegt niemand vorn",
+        f"Am deutlichsten vorn liegt {fav}: {prozent(p)} gegen {geg}",
+        f"{fav} führt die Liste an: {prozent(p)} gegen {geg}",
+    )[paket["spieltag"] % 4]
     if offen == 0:
         unter = f"In allen {len(spiele)} Spielen hat die Formel einen Favoriten mit mindestens 40 %."
     elif offen == 1:

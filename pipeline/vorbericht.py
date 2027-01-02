@@ -169,7 +169,7 @@ def text(paket, kurz=lambda n: n):
         p = _p(sicher["modell"])
         teile.append(f"- Am klarsten: **{kurz(sicher['heim'])} – {kurz(sicher['gast'])}** mit {_pz(max(p))} für den {WORT[tipp(p)[0]]}.")
         p = _p(offen["modell"])
-        teile.append(f"- Am offensten: **{kurz(offen['heim'])} – {kurz(offen['gast'])}** ({_drei(p)}).")
+        teile.append(f"- Am ausgeglichensten: **{kurz(offen['heim'])} – {kurz(offen['gast'])}** ({_drei(p)}).")
         knappe = [s for s in mit_formel if tipp(_p(s["modell"]))[1]]
         if knappe:
             teile.append("- Münzwurf-Tipps (unter 3 Prozentpunkten Vorsprung): "
@@ -188,7 +188,7 @@ def text(paket, kurz=lambda n: n):
             for s in strittig:
                 f, m = _p(s["modell"]), _p(s["markt"])
                 teile.append(f"- **{kurz(s['heim'])} – {kurz(s['gast'])}:** Formel {_drei(f)}, Markt {_drei(m)}")
-            teile += ["", "[AUS DER REDAKTION: Wem traust du hier mehr – und warum?]", ""]
+            teile += ["", "[AUS DER REDAKTION: eine kurze, offene Frage an die Leser zum wichtigsten Spiel, siehe STIL.md]", ""]
         else:
             teile += ["Formel und Markt liegen diesmal überall nah beieinander (höchstens 5 Prozentpunkte Abstand).", ""]
 
