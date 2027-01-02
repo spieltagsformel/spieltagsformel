@@ -1,4 +1,4 @@
-<!-- vorbericht-auto sha=8bad5c20d26e5483 -->
+<!-- vorbericht-auto sha=8eacb6c60a666d4b -->
 # Die Formel sagt: Bayern vorn, Köln – Freiburg offen
 
 *Vorbericht zum 15. Spieltag 2026/27 · Titel ist ein Vorschlag – [AUS DER REDAKTION: anpassen oder übernehmen]*
@@ -9,23 +9,23 @@
 
 - Die Formel sieht 5× den Gastgeber, 4× die Gäste vorn. Remis ist bei keinem Spiel der wahrscheinlichste Ausgang – typisch, weil ein Unentschieden selten über 30 % liegt.
 - Am klarsten: **Gladbach – Bayern** mit 73 % für den Auswärtssieg.
-- Am offensten: **Köln – Freiburg** (27 % · 28 % · 45 %).
+- Am ausgeglichensten: **Köln – Freiburg** (27 % · 28 % · 45 %).
 
 ## Formel gegen Markt
 
 Hier sieht die Formel das Spiel anders als die Buchmacher im Durchschnitt (ohne Marge). Die Marktwerte ändern sich bis zum Anpfiff noch, den Stand nennen wir unter „Alle Spiele“:
 
 - **Paderborn – Leipzig:** Formel 22 % · 27 % · 51 %, Markt 17 % · 18 % · 64 %
-- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 61 % · 21 % · 19 %
+- **Bremen – Union:** Formel 51 % · 27 % · 22 %, Markt 60 % · 21 % · 19 %
 - **Dortmund – Mainz:** Formel 66 % · 22 % · 12 %, Markt 57 % · 22 % · 21 %
 
-[AUS DER REDAKTION: Wem traust du hier mehr – und warum?]
+[AUS DER REDAKTION: eine kurze, offene Frage an die Leser zum wichtigsten Spiel, siehe STIL.md]
 
 ## Alle Spiele
 
 Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 
-*Marktwerte: Stand Freitag, 1. Januar, 14:46 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
+*Marktwerte: Stand Samstag, 2. Januar, 13:23 Uhr. Sie können sich bis zum Anpfiff noch ändern. Abgerechnet wird mit dem letzten Stand vor dem Anpfiff.*
 
 ### Freitag, 8. Januar
 
@@ -54,7 +54,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Köln Platz 11 (Form USNSU) gegen Freiburg Platz 2 (Form SUUSS)
 - **Erwartete Tore:** 1,5 : 1,5
 - **Formel:** 27 % · 28 % · 45 % → Auswärtssieg
-- **Markt:** 31 % · 27 % · 42 % → Auswärtssieg
+- **Markt:** 31 % · 26 % · 42 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Köln: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Freiburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -102,7 +102,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Stuttgart Platz 13 (Form UUNSN) gegen Augsburg Platz 6 (Form SSSNS)
 - **Erwartete Tore:** 2,2 : 1,4
 - **Formel:** 53 % · 26 % · 21 % → Heimsieg
-- **Markt:** 51 % · 21 % · 28 % → Heimsieg
+- **Markt:** 52 % · 21 % · 27 % → Heimsieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Einzelspiel), DAZN (Konferenz) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Stuttgart: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Augsburg: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -116,7 +116,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Gladbach Platz 18 (Form NUNUN) gegen Bayern Platz 4 (Form UUSNS)
 - **Erwartete Tore:** 1,2 : 2,7
 - **Formel:** 8 % · 19 % · 73 % → Auswärtssieg
-- **Markt:** 13 % · 16 % · 71 % → Auswärtssieg
+- **Markt:** 13 % · 16 % · 72 % → Auswärtssieg
 - **Tabellen-Regel:** Auswärtssieg
 - **Wo läuft das Spiel?** voraussichtlich Sky/WOW (Topspiel) [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Gladbach: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Bayern: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
@@ -132,7 +132,7 @@ Wahrscheinlichkeiten in der Reihenfolge Heimsieg · Remis · Auswärtssieg.
 - **Tabelle:** Bremen Platz 9 (Form SUNNN) gegen Union Platz 17 (Form NNNNN)
 - **Erwartete Tore:** 1,9 : 1,1
 - **Formel:** 51 % · 27 % · 22 % → Heimsieg
-- **Markt:** 61 % · 21 % · 19 % → Heimsieg
+- **Markt:** 60 % · 21 % · 19 % → Heimsieg
 - **Tabellen-Regel:** Heimsieg
 - **Wo läuft das Spiel?** voraussichtlich DAZN [PRÜFEN: Ansetzung und mögliches Free-TV-Spiel]
 - **Fehlen sicher:** Bremen: [PRÜFEN: nur bestätigte Ausfälle mit Quelle] · Union: [PRÜFEN: nur bestätigte Ausfälle mit Quelle]
